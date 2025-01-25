@@ -1,5 +1,5 @@
 # Proyecto final 1
-## Grupo 10 Integrantes
+## Grupo 10 - Integrantes
 | Nombre| Correo|
 | ----------- | ----------- |
 | Paula Bohórquez |p.bohorqueza@uniandes.edu.co|
