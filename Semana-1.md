@@ -3,6 +3,10 @@
 
 
 # Mapa de Epicas y Funcionalidades
+<img width="911" alt="image" src="https://github.com/user-attachments/assets/4b5a84d9-97f0-4a6f-b709-78d6c9ae08b3" />
+
+
+[Link al Miro](https://miro.com/app/board/uXjVLrdWgy8=/?share_link_id=10103982010)
 
 
 # Video
