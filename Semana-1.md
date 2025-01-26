@@ -2,6 +2,7 @@
 [G10-Acta-de-Constitución.pdf](https://github.com/user-attachments/files/18548613/G10-Acta-de-Constitucion.pdf)
 
 
-# Mapa de historias de usuario 
+# Mapa de Epicas y Funcionalidades
+
 
 # Video
