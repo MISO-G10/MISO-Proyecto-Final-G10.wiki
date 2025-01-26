@@ -10,3 +10,4 @@
 
 
 # Video
+[Link al video explicativo](https://uniandes.voicethread.com/myvoice/thread/29794916/168430029)
