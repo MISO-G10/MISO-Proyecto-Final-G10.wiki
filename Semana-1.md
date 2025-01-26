@@ -1,5 +1,6 @@
-# Acta de constitucion
-https://docs.google.com/document/d/1Y9XOovZuqkx_KA47DKmExWpiFG9vasicsljRt19L1hk/edit?usp=sharing
+# Acta de constitución
+[G10-Acta-de-Constitución.pdf](https://github.com/user-attachments/files/18548613/G10-Acta-de-Constitucion.pdf)
+
 
 # Mapa de historias de usuario 
 
