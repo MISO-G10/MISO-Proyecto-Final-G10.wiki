@@ -1,5 +1,11 @@
 ## Backlog funcionalidades y arquitectura
 https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog 
+***
+
+## EDT - Ejemplo
+https://drive.google.com/drive/u/2/folders/1bFwAPkTETnQeAl622AHCZ5-VqYsc1WYY
+
+
 
 ***
 
