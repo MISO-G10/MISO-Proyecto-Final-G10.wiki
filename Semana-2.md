@@ -41,6 +41,7 @@
 
 
 ### Diagrama de dominio
+![Diagrama de dominio](https://github.com/user-attachments/assets/76f77bc6-97fe-45aa-9ea7-d88eb1fcce1e)
 
 
 ### Diagrama de despliegue
