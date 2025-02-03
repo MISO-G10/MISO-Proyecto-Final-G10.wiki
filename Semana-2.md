@@ -38,7 +38,7 @@ https://drive.google.com/file/d/1UmqdjVexlGuouX0XxASMkxGZYOIpJPwG/view?usp=shari
 
 ### Diagrama de contexto
 ![Diagrama de contexto](https://github.com/user-attachments/assets/7ebfc2d7-9bd6-4cfd-a896-62ebfa94c97c)
-
+[Vista ampliada del diagrama](https://drive.google.com/file/d/1GPt2AcidCOIvmxK5ETgpThUHSi8hI_DY/view?usp=sharing)
 
 ### Diagrama de componentes
 ![Diagrama de componentes](https://github.com/user-attachments/assets/c9b81874-e02a-412f-ae19-21ee3f9262f6)
