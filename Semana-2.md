@@ -52,3 +52,4 @@
 ***
 
 ## Video explicativo
+[Link al video](https://uniandes.voicethread.com/myvoice/thread/29855549)
