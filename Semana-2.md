@@ -1,7 +1,7 @@
 ## Backlog funcionalidades y arquitectura
 https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog 
 ***
-
+## Alcance del proyecto
 
 ### Diagrama EDT
 https://drive.google.com/file/d/1UmqdjVexlGuouX0XxASMkxGZYOIpJPwG/view?usp=sharing
