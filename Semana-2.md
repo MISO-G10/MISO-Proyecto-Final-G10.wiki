@@ -49,4 +49,5 @@ https://drive.google.com/file/d/1UmqdjVexlGuouX0XxASMkxGZYOIpJPwG/view?usp=shari
 
 ### Diagrama de despliegue
 ![image](https://github.com/user-attachments/assets/97c439a6-6cc9-44ce-92b3-7d050c8fd3d1)
+https://drive.google.com/file/d/1jCO-XvXNfA8xHPPLRuCKjoeI-evsdLh7/view?usp=sharing
 
