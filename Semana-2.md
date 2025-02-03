@@ -12,10 +12,7 @@ https://drive.google.com/file/d/1UmqdjVexlGuouX0XxASMkxGZYOIpJPwG/view?usp=shari
 ***
 
 ## Objetivos, restricciones, requisitos de calidad
-https://docs.google.com/presentation/d/1zPAXG4Zap3QAVGBBZO1Jw1kvLFsgsulk/edit?usp=sharing&ouid=112015054430412039977&rtpof=true&sd=true
-
-## Requisitos de calidad
-https://docs.google.com/presentation/d/1j-DwQCu9wcIQbJIQMB_m6VewR-CCiIdl/edit?usp=drive_link&ouid=112015054430412039977&rtpof=true&sd=true
+[Objetivos, restricciones & requisitos de calidad.pdf](https://github.com/user-attachments/files/18635043/Objetivos.restricciones.requisitos.de.calidad.1.pdf)
 
 ## Ejemplo backlog de arquitectura
 https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/wiki/ASR-%E2%80%90--Semana-1
