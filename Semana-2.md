@@ -31,7 +31,8 @@ https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/wiki/ASR-%E2%80%90
 ***
 
 ## Documento de estrategia de pruebas
-https://docs.google.com/document/d/1xBNX0SAtMKQ7iHvlvv2RgBdBSN5A82ko/edit?usp=drive_link&ouid=112015054430412039977&rtpof=true&sd=true
+[Estrategia de Pruebas - CCP Gestión](https://github.com/user-attachments/files/18635055/Estrategia.de.Pruebas.-.CCP.pdf)
+
 
 
 ***
