@@ -42,5 +42,4 @@ https://drive.google.com/file/d/1gM3AdZ3eGyyYBMRYoFIZ9u0f3jCwh0CP/view?usp=drive
 
 ### Diagrama de despliegue
 ![image](https://github.com/user-attachments/assets/97c439a6-6cc9-44ce-92b3-7d050c8fd3d1)
-![diagrama despliegue](https://github.com/user-attachments/assets/7019f515-45a2-472b-beca-9bcb1efdb48f)
 
