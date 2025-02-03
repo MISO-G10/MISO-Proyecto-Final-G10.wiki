@@ -19,20 +19,15 @@ https://docs.google.com/document/d/1V6P8Qy3NpNz-yHLQrz0Uj1TUH-FgQJSt4Vvd_qZCPNU/
 ***
 
 ## Objetivos, restricciones, requisitos de calidad
-https://docs.google.com/presentation/d/1zPAXG4Zap3QAVGBBZO1Jw1kvLFsgsulk/edit?usp=sharing&ouid=112015054430412039977&rtpof=true&sd=true
-
-## Requisitos de calidad
-https://docs.google.com/presentation/d/1j-DwQCu9wcIQbJIQMB_m6VewR-CCiIdl/edit?usp=drive_link&ouid=112015054430412039977&rtpof=true&sd=true
+[Objetivos, restricciones & requisitos de calidad.pdf](https://github.com/user-attachments/files/18635073/Objetivos.restricciones.requisitos.de.calidad.1.pdf)
 
 ## Ejemplo backlog de arquitectura
-https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/wiki/ASR-%E2%80%90--Semana-1
-
+[Backlog de Arquitectura](https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
 
 ***
 
 ## Documento de estrategia de pruebas
 [Estrategia de Pruebas - CCP Gestión](https://github.com/user-attachments/files/18635055/Estrategia.de.Pruebas.-.CCP.pdf)
-
 
 
 ***
