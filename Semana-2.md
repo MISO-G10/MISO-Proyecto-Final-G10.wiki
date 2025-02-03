@@ -12,6 +12,7 @@ https://drive.google.com/file/d/1UmqdjVexlGuouX0XxASMkxGZYOIpJPwG/view?usp=shari
 
 ### EDT formato tabular
 https://docs.google.com/document/d/1V6P8Qy3NpNz-yHLQrz0Uj1TUH-FgQJSt4Vvd_qZCPNU/edit?usp=sharing
+
 [EDT formato de tabular.docx](https://github.com/user-attachments/files/18635046/EDT.formato.de.tabular.docx)
 
 
