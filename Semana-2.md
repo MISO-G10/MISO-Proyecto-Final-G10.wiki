@@ -23,7 +23,8 @@
 ***
 
 ## Documento de estrategia de pruebas
-[Estrategia de Pruebas - CCP Gestión](https://github.com/user-attachments/files/18635055/Estrategia.de.Pruebas.-.CCP.pdf)
+[Estrategia de Pruebas - CCP v1](https://github.com/user-attachments/files/18635329/Estrategia.de.Pruebas.-.CCP-v1.pdf)
+
 
 
 ***
