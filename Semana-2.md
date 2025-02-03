@@ -39,3 +39,7 @@ https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/wiki/ASR-%E2%80%90
 
 ## Visión de arquitectura
 https://drive.google.com/file/d/1gM3AdZ3eGyyYBMRYoFIZ9u0f3jCwh0CP/view?usp=drive_link
+
+### Diagrama de despliegue
+![image](https://github.com/user-attachments/assets/97c439a6-6cc9-44ce-92b3-7d050c8fd3d1)
+
