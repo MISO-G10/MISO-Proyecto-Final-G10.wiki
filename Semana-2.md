@@ -1,11 +1,10 @@
 ## Alcance del proyecto
 
 ### Diagrama EDT
-https://drive.google.com/file/d/1UmqdjVexlGuouX0XxASMkxGZYOIpJPwG/view?usp=sharing
 
 ![image](https://github.com/user-attachments/assets/24d0f2e9-9794-419e-9d9b-2ed0fdf729af)
 
-[EDT-ProyectoFinal.drawio.pdf](https://github.com/user-attachments/files/18635039/EDT-ProyectoFinal.drawio.pdf)
+[Vista ampliada](https://github.com/user-attachments/files/18635039/EDT-ProyectoFinal.drawio.pdf)
 
 ### EDT formato tabular
 
