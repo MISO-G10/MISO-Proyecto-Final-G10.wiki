@@ -20,6 +20,8 @@
 
 ***
 ## Documento de estrategia de pruebas.
+[Estrategia de Pruebas - CCP - v1.1.docx](https://github.com/user-attachments/files/18727953/Estrategia.de.Pruebas.-.CCP.-.v1.1.docx)
+
 
 ***
 ## Definición de frameworks y ambientes.
