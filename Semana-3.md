@@ -27,3 +27,9 @@
 ## Definición de frameworks y ambientes.
 [Frameworks.pdf](https://github.com/user-attachments/files/18728028/Frameworks.pdf)
 
+
+***
+## Tablero de Actividades
+[Tablero de actividades](https://github.com/users/pbohorqueza/projects/6)
+
+
