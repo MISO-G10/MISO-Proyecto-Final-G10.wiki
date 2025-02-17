@@ -4,7 +4,7 @@
 ### Modelo de componentes - vista ampliada
 ![Diagrama de componentes V2 drawio](https://github.com/user-attachments/assets/9cb847c2-1708-4364-a178-5f6fc798d124)
 
-### Modelo de datos - vista ampliada
+### Modelo de información - vista ampliada
 ![Datos](https://github.com/user-attachments/assets/ff67e330-f1de-45db-ba61-9ca29f337275)
 
 ### Modelo de despliegue - vista ampliada
