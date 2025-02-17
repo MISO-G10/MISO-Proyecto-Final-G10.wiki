@@ -13,6 +13,7 @@
 ## Documento de estrategia de pruebas
 [Estrategia de Pruebas - CCP - v1.2.pdf](https://github.com/user-attachments/files/18818223/Estrategia.de.Pruebas.-.CCP.-.v1.2.pdf)
 
+https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=sharing 
 
 
 ***
