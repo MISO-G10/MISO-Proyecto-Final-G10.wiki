@@ -1,4 +1,8 @@
-## Modelos de arquitectura con patrones detallados
+## Modelos de arquitectura con patrones, tácticas y estilos de arquitectura
+
+### Modelo de componentes - vista ampliada
+![Diagrama de componentes V2 drawio](https://github.com/user-attachments/assets/9cb847c2-1708-4364-a178-5f6fc798d124)
+
 
 ***
 ## Documento de estrategia de pruebas
@@ -7,7 +11,7 @@
 
 
 ***
-## Experimento
+## Diseño del Experimento
 
 
 
