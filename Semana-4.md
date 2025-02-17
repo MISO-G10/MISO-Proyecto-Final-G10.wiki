@@ -8,7 +8,7 @@
 
 ### Modelo de despliegue - vista ampliada
 ![Imagen de WhatsApp 2025-02-16 a las 22 43 49_6d106e8a](https://github.com/user-attachments/assets/449e90bf-f92f-46d6-a554-f2e9d45212ee)
-https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=sharing 
+https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=sharing
 
 ***
 ## Documento de estrategia de pruebas
