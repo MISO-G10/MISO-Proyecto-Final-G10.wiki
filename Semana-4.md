@@ -18,7 +18,7 @@ https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=shari
 
 ***
 ## Diseño del Experimento
-[Diseño-experimento-G10.pdf](https://github.com/user-attachments/files/18818270/Diseno-experimento-G10.pdf)
+[Diseño-experimento-G10.pdf](https://github.com/user-attachments/files/18818434/Diseno-experimento-G10.pdf)
 
 
 
