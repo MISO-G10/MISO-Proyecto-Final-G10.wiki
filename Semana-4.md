@@ -14,6 +14,7 @@
 
 ***
 ## Diseño del Experimento
+[Diseño-experimento-G10.pdf](https://github.com/user-attachments/files/18818140/Diseno-experimento-G10.pdf)
 
 
 
