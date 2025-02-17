@@ -6,6 +6,9 @@
 ### Modelo de datos - vista ampliada
 ![Datos](https://github.com/user-attachments/assets/f601b199-03f7-4507-8b4e-793b87dd756e)
 
+### Modelo de despliegue - vista ampliada
+![Imagen de WhatsApp 2025-02-16 a las 22 43 49_6d106e8a](https://github.com/user-attachments/assets/449e90bf-f92f-46d6-a554-f2e9d45212ee)
+
 ***
 ## Documento de estrategia de pruebas
 [Estrategia de Pruebas - CCP - v1.2.pdf](https://github.com/user-attachments/files/18818223/Estrategia.de.Pruebas.-.CCP.-.v1.2.pdf)
