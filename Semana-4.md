@@ -1,4 +1,5 @@
 ## Modelos de arquitectura con patrones, tácticas y estilos de arquitectura
+[TácticasArquitectura - G10.pptx](https://github.com/user-attachments/files/18818509/TacticasArquitectura.-.G10.pptx)
 
 ### Modelo de componentes - vista ampliada
 ![Diagrama de componentes V2 drawio](https://github.com/user-attachments/assets/9cb847c2-1708-4364-a178-5f6fc798d124)
