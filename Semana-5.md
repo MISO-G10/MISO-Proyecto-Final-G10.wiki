@@ -6,7 +6,7 @@
 ![Diagrama de componentes V2 drawio (1)](https://github.com/user-attachments/assets/4d06a0ec-ab7a-499c-b685-026cbc9858e6)
 
 ### Modelo de información - vista ampliada
-![Datos](https://github.com/user-attachments/assets/ff67e330-f1de-45db-ba61-9ca29f337275)
+![Datos](https://github.com/user-attachments/assets/aad72c2e-50f5-46c1-b485-5597e6b4ad0c)
 
 ### Modelo de despliegue - vista ampliada
 ![Imagen de WhatsApp 2025-02-16 a las 22 43 49_6d106e8a](https://github.com/user-attachments/assets/449e90bf-f92f-46d6-a554-f2e9d45212ee)
