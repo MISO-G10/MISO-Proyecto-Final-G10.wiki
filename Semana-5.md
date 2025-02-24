@@ -21,7 +21,7 @@ https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=shari
 ## Diseño del Experimento 
 [Experimento I - Disponibilidad.pdf](https://github.com/user-attachments/files/18818434/Diseno-experimento-G10.pdf)
 
-[Experimento II - Disponibilidad.pdf](https://github.com/user-attachments/files/18934538/G10-diseno-experim-seguridad.pdf)
+[Experimento II - Seguridad.pdf](https://github.com/user-attachments/files/18934538/G10-diseno-experim-seguridad.pdf)
 
 
 
