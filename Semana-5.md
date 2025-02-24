@@ -14,8 +14,7 @@ https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=shari
 
 ***
 ## Documento de estrategia de pruebas
-
-[Estrategia de Pruebas - CCP - v1.3](https://github.com/user-attachments/files/18934586/Estrategia.de.Pruebas.-.CCP.-.v1.3.pdf)
+[Estrategia de Pruebas - CCP - v1.3.pdf](https://github.com/user-attachments/files/18934591/Estrategia.de.Pruebas.-.CCP.-.v1.3.pdf)
 
 ***
 ## Diseño del Experimento 
