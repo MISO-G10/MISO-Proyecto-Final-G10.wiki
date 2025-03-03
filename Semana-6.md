@@ -11,5 +11,7 @@
 
 [Link a los prototipos en Figma](https://www.figma.com/design/JporuTX8ayYkPDGs9W8MwZ/CCP-Gestion-Prototipos?node-id=16-206&t=nuKXFPwcu9qjbw93-1)
 
+[Prototipo web](https://www.figma.com/proto/JporuTX8ayYkPDGs9W8MwZ/CCP-Gestion-Prototipos?node-id=48-1069&p=f&t=dEdZyoTWuNtbU09J-1&scaling=min-zoom&content-scaling=fixed&page-id=16%3A206&starting-point-node-id=48%3A1069)
+[Prototipo mobile](https://www.figma.com/proto/JporuTX8ayYkPDGs9W8MwZ/CCP-Gestion-Prototipos?node-id=25-1423&p=f&t=irqeVTR2Ao0KUPzO-1&scaling=scale-down&content-scaling=fixed&page-id=16%3A207&starting-point-node-id=25%3A1423)
 ## Tablero del proyecto
 [Link al tablero](https://github.com/users/pbohorqueza/projects/6/views/1)
