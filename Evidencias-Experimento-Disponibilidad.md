@@ -7,6 +7,14 @@ http://35.239.230.106:3001/inventario
 El contenedor con Redis está expuesto en el puerto 6379. Si tiene redis-cli:
 redis-cli -h 35.239.230.106 -p 6379
 
+<img width="1117" alt="Screenshot 2025-03-09 at 3 37 04 PM" src="https://github.com/user-attachments/assets/66fc5e46-794a-4be9-bd89-b9b7409e8a7f" />
+
+<img width="1052" alt="Screenshot 2025-03-09 at 3 37 17 PM" src="https://github.com/user-attachments/assets/c29e8886-44e0-467b-9ade-0c3f397e941e" />
+
+<img width="1082" alt="Screenshot 2025-03-09 at 3 37 35 PM" src="https://github.com/user-attachments/assets/c48b7458-678a-42ed-ad45-b9b54fae7d74" />
+
+
+
 Ejemplo respuesta del componente Monitor
 ```
 {
@@ -181,4 +189,9 @@ Ejemplos de registros tomados de Redis insights:
 {"status": "SUCCESS", "result": "InventarioService responde correctamente - OK", "traceback": null, "children": [], "date_done": "2025-03-09T19:15:40.399384", "task_id": "0026a681-888c-4704-a1df-1062265a36da"}
 
 ```
+
+Finalmente se revisan algunas gráficas de Observabilidad en GCP.
+En el segundo test se evidencia un pico considerable en la CPU, a pesar de que no hubo una latencia de mas de 418ms en ninguno de los microservicios. Esto no afecta nuestra decisión de rquitectura ya que para propósitos del experimento y limitaciones académicas, la máquina configurada solo tiene RAM de 2GB y 1 CPU
+
+<img width="784" alt="Screenshot 2025-03-09 at 3 38 15 PM" src="https://github.com/user-attachments/assets/0910e7b0-1b5b-4c24-a0a2-c9d2066a2509" />
 
