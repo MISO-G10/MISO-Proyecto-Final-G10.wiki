@@ -122,7 +122,7 @@ Ejemplo respuesta de componente InventarioService
 
 ## Análisis de los resultados.
 
-Pruebas de Carga con Locust:
+Pruebas de Carga con **Locust**:
 
 Configuración:
 
@@ -135,6 +135,13 @@ Este parámetro define la velocidad a la que nuevos usuarios se añaden al siste
 Para simular un escenario realista de acuerdo al número de usuarios ya configurados, tomaremos 10 usuarios por segundo.
 <img width="1430" alt="Screenshot 2025-03-09 at 3 19 55 PM" src="https://github.com/user-attachments/assets/63c35c98-caad-4e65-bfd0-9c0fafbc59d7" />
 
+Se inicia el test y no se evidencian fallas, y una latencia máxim de 198ms para el servicio Inventarios y 229ms para el Servicio Monitor, lo que está bastante lejos de los 2,000ms máximos en la hipótesis del experimento:
+
+<img width="1511" alt="Screenshot 2025-03-09 at 3 21 39 PM" src="https://github.com/user-attachments/assets/1cc5cd69-33dc-45fb-bb2e-555d06c4c351" />
+
+<img width="1484" alt="Screenshot 2025-03-09 at 3 22 06 PM" src="https://github.com/user-attachments/assets/d42cdb12-81c3-45f5-820c-17d47589a519" />
+
+<img width="1512" alt="Screenshot 2025-03-09 at 3 22 20 PM" src="https://github.com/user-attachments/assets/02b99698-4163-4b04-97d2-2600115b3f6d" />
 
 
 
