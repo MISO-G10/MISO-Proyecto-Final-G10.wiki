@@ -21,9 +21,11 @@ Nota: evidencias en video se pueden revisar adicionalmente en el video del entre
 Nota: evidencias en video se pueden revisar adicionalmente en el video del entregable de la semana.
 
 **Documento de arquitectura ajustado**
+
 xxxxxxx
 
 **Versión inicial del plan de trabajo Proyecto Final 2**
+
 - Versión inicial del plan de trabajo para los sprints 1, 2 y 3 de Proyecto Final 2
 - Versión inicial del detalle de historias de usuario (funcional y arquitectura) refinadas para el Sprint 1 del Proyecto II
 
