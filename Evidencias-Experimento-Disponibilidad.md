@@ -122,7 +122,24 @@ Ejemplo respuesta de componente InventarioService
 
 ## Análisis de los resultados.
 
-Redis Insights:
+Pruebas de Carga con Locust:
+
+Configuración:
+
+**Número de usuarios concurrentes (Number of users):**
+Este valor representa la cantidad máxima de usuarios simultáneos que interactuarán con los microservicios. Para propósitos del experimento usaremos 100 usuarios simultaneos.
+
+**Tasa de incremento (Ramp up) - Usuarios iniciados por segundo:**
+Este parámetro define la velocidad a la que nuevos usuarios se añaden al sistema al inicio de la prueba. Una tasa de incremento adecuada es crucial para simular escenarios realistas y evitar sobrecargar el sistema de manera abrupta.
+
+Para simular un escenario realista de acuerdo al número de usuarios ya configurados, tomaremos 10 usuarios por segundo.
+<img width="1430" alt="Screenshot 2025-03-09 at 3 19 55 PM" src="https://github.com/user-attachments/assets/63c35c98-caad-4e65-bfd0-9c0fafbc59d7" />
+
+
+
+
+
+**Redis Insights:**
 estas imágenes muestran la aplicación Redis Insights  conectada a la IP del experimiento corriendo en GCP.
 A pesar de que el servidor se configuró con una instancia muy pequeña: Debian, 2GB de memoria y 1 CPU, no se evidencia problemas de memoria o congestión en los datos.
 
