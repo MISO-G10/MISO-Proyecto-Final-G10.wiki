@@ -13,7 +13,7 @@
 [Evidencias experimento seguridad](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/wiki/Evidencias-Experimento-Disponibilidad)
 Nota: evidencias en video se pueden revisar adicionalmente en el video del entregable de la semana.
 
-Diseño el Experimento Disponibilidad:
+**Diseño el Experimento Seguridad:**
 [Experimento de seguridad](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/tree/master/experimento-seguridad)
 
 
