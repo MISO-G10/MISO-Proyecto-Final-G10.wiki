@@ -143,11 +143,10 @@ Se inicia el test y no se evidencian fallas, y una latencia máxim de 198ms para
 
 <img width="1512" alt="Screenshot 2025-03-09 at 3 22 20 PM" src="https://github.com/user-attachments/assets/02b99698-4163-4b04-97d2-2600115b3f6d" />
 
-
 Haremos una segunda prueba con valores mas altos:
 
 **Número de usuarios concurrentes: 50**
-Este valor representa la cantidad máxima de usuarios simultáneos que interactuarán con los microservicios. Para propósitos del experimento usaremos 100 usuarios simultaneos.
+Este valor representa la cantidad máxima de usuarios simultáneos que interactuarán con los microservicios. Para propósitos del experimento usaremos 100 usuarios simultáneos.
 
 **Tasa de incremento - Usuarios iniciados por segundo: 200**
 
