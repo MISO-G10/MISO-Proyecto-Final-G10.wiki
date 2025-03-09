@@ -10,7 +10,7 @@
 [Resultados-Experimentación-disponibilidad.pptx.pdf](https://github.com/user-attachments/files/19151776/Resultados-Experimentacion-disponibilidad.pptx.pdf)
 
 Evidencias de Resultados experimento Disponibilidad:
-
+[Evidencias experimento seguridad](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/wiki/Evidencias-Experimento-Disponibilidad)
 
 Diseño el Experimento Disponibilidad:
 [Experimento de seguridad](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/tree/master/experimento-seguridad)
