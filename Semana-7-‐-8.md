@@ -20,9 +20,14 @@ Nota: evidencias en video se pueden revisar adicionalmente en el video del entre
 [Evidencias experimento Seguridad](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/wiki/Evidencias-Experimento-Seguridad)
 Nota: evidencias en video se pueden revisar adicionalmente en el video del entregable de la semana.
 
+**Documento de arquitectura ajustado**
+xxxxxxx
 
+**Versión inicial del plan de trabajo Proyecto Final 2**
+- Versión inicial del plan de trabajo para los sprints 1, 2 y 3 de Proyecto Final 2
+- Versión inicial del detalle de historias de usuario (funcional y arquitectura) refinadas para el Sprint 1 del Proyecto II
 
-## Avance del prototipo  (mockup) web/móvil. 
+## Prototipos de navegación web/móvil. 
 
 [Prototipo web](https://www.figma.com/proto/JporuTX8ayYkPDGs9W8MwZ/CCP-Gestion-Prototipos?node-id=48-1069&p=f&t=dEdZyoTWuNtbU09J-1&scaling=min-zoom&content-scaling=fixed&page-id=16%3A206&starting-point-node-id=48%3A1069)
 
