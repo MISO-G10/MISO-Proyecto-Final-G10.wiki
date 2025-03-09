@@ -11,8 +11,22 @@ Posterior a esto se siguieron las instrucciones dispuestas en el README de la ca
 
 <img width="896" alt="1-levantando-compose" src="https://github.com/user-attachments/assets/0cb7774f-77ae-49f1-b398-a76097bc0f1d" />
 
-Se ejecutó manualmente el Logger (descrito en el README) para empezar a hacer peticiones a los dos servicios y guardar los resultados
+Se ejecutó manualmente el Logger (descrito en el README) para empezar a hacer peticiones a los dos servicios y guardar los resultados con el comando
+
+docker exec -it Logger python /app/app.py
 
 ![Ejecucion-experimento](https://github.com/user-attachments/assets/09d28941-e1b0-4bd0-a613-c632358ca7e5)
 
 Y se finalizó el experimento guardando los resultados en el archivo log_experimento.json
+
+<img width="884" alt="3-resultados-ejecucion" src="https://github.com/user-attachments/assets/71469de4-dda8-4d48-a77d-96aded7f6e1c" />
+
+Para visualizarlos finalmente en la instancia
+
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/8eaf0f25-80ef-42f4-9cbd-f0b901da871b" />
+
+Al analizar esta información se pudo evidenciar que
+
+
+
+
