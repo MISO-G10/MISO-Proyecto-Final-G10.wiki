@@ -1,7 +1,7 @@
 ## Design System/Style Tile
 [Design System - CCP Gestión.pdf](https://github.com/user-attachments/files/18934768/Design.System.-.CCP.Gestion.pdf)
 
-## Avance de la ejecución de los experimentos    
+## Ejecución de los experimentos y Resultados
 
 **Diseño Experimento Disponibilidad:**
 [Experimento de disponibilidad](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/tree/master/experimento-disponibilidad) 
