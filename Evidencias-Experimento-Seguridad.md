@@ -1,1 +1,18 @@
-.
+Se usó el servicio Cloud Engine de GCP para la ejecución del experimento. Se utilizó una instancia con las siguientes características
+
+<img width="941" alt="image" src="https://github.com/user-attachments/assets/65a6e528-2d22-4f23-ac5b-c6edbb85b387" />
+
+<img width="823" alt="image" src="https://github.com/user-attachments/assets/7a076c73-1211-417e-aef7-925d931e2e4e" />
+
+<img width="1024" alt="image" src="https://github.com/user-attachments/assets/2bafc045-a42b-4252-b2a9-bc87196200e3" />
+
+Mediante el SSH se realizó la conexión a la máquina, para posteriormente instalar Docker, Docker Compose y clonar el repositorio del proyecto.
+Posterior a esto se siguieron las instrucciones dispuestas en el README de la carpeta experimento-seguridad de este repositorio para levantar los servicios usando docker compose. 
+
+<img width="896" alt="1-levantando-compose" src="https://github.com/user-attachments/assets/0cb7774f-77ae-49f1-b398-a76097bc0f1d" />
+
+Se ejecutó manualmente el Logger (descrito en el README) para empezar a hacer peticiones a los dos servicios y guardar los resultados
+
+![Ejecucion-experimento](https://github.com/user-attachments/assets/09d28941-e1b0-4bd0-a613-c632358ca7e5)
+
+Y se finalizó el experimento guardando los resultados en el archivo log_experimento.json
