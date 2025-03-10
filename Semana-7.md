@@ -6,7 +6,7 @@
 **Diseño Experimento Disponibilidad:**
 [Experimento de disponibilidad](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/tree/master/experimento-disponibilidad) 
 
-**Resultados Experimento Disponibilidad:**
+**Resultados y Análisis del Experimento de Disponibilidad:**
 [Resultados-Experimentación-disponibilidad.pptx.pdf](https://github.com/user-attachments/files/19151776/Resultados-Experimentacion-disponibilidad.pptx.pdf)
 
 **Evidencias de Resultados experimento Disponibilidad**
@@ -19,6 +19,10 @@ Nota: evidencias en video se pueden revisar adicionalmente en el video del entre
 **Evidencias de Resultados experimento Seguridad**
 [Evidencias experimento Seguridad](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/wiki/Evidencias-Experimento-Seguridad)
 Nota: evidencias en video se pueden revisar adicionalmente en el video del entregable de la semana.
+
+**Resultados y Análisis del Experimento de Seguridad:**
+[Resultados-Experimentación-Seguridad.pptx.pdf](https://github.com/user-attachments/files/19153821/Resultados-Experimentacion-Seguridad.pptx.pdf)
+
 
 **Documento de arquitectura ajustado**
 
