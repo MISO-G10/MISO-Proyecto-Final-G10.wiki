@@ -26,7 +26,7 @@ Nota: evidencias en video se pueden revisar adicionalmente en el video del entre
 
 **Documento de arquitectura ajustado**
 
-xxxxxxx
+No se hicieron ajustes a la arquitectura entregada previamente ya que ambas hipótesis de los experimentos se cumplieron con la arquitectura propuesta.
 
 **Versión inicial del plan de trabajo Proyecto Final 2**
 
