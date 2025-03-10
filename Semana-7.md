@@ -59,5 +59,9 @@ Las Historias de Arquitectura se pueden revisar en Jira en el listado "Backlog d
 [Prototipo web](https://www.figma.com/proto/JporuTX8ayYkPDGs9W8MwZ/CCP-Gestion-Prototipos?node-id=48-1069&p=f&t=dEdZyoTWuNtbU09J-1&scaling=min-zoom&content-scaling=fixed&page-id=16%3A206&starting-point-node-id=48%3A1069)
 
 [Prototipo mobile](https://www.figma.com/proto/JporuTX8ayYkPDGs9W8MwZ/CCP-Gestion-Prototipos?node-id=25-1423&p=f&t=irqeVTR2Ao0KUPzO-1&scaling=scale-down&content-scaling=fixed&page-id=16%3A207&starting-point-node-id=25%3A1423)
+
+Informe de validación de pruebas con usuario
+[Informe de Pruebas de Validación con Usuarios.pdf](https://github.com/user-attachments/files/19154597/Informe.de.Pruebas.de.Validacion.con.Usuarios.pdf)
+
 ## Tablero del proyecto
 [Link al tablero](https://github.com/users/pbohorqueza/projects/6/views/1)
