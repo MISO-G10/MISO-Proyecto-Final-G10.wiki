@@ -43,6 +43,10 @@ Nota: No se hicieron ajustes a la arquitectura entregada previamente ya que amba
 
 [HUW19-Crear vendedores](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-56)
 
+[HUM03 - Listar pedidos realizados](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-35?atlOrigin=eyJpIjoiOGZlY2E2MDE0YzY1NDBmMjkyNWYxYWEzY2JiOTdkZmIiLCJwIjoiaiJ9) 
+
+[HUM04-Ver detalle de pedido realizado](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-36?atlOrigin=eyJpIjoiMzg1NjdhNmZjYmU4NDcwNWI5MjBiMDVkNzI2NmU5M2MiLCJwIjoiaiJ9) 
+
 ## Prototipos de navegación web/móvil. 
 
 [Prototipo web](https://www.figma.com/proto/JporuTX8ayYkPDGs9W8MwZ/CCP-Gestion-Prototipos?node-id=48-1069&p=f&t=dEdZyoTWuNtbU09J-1&scaling=min-zoom&content-scaling=fixed&page-id=16%3A206&starting-point-node-id=48%3A1069)
