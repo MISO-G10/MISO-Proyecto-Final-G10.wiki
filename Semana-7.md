@@ -32,7 +32,7 @@ Nota: No se hicieron ajustes a la arquitectura entregada previamente ya que amba
 [Ir al proyecto en Jira](https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?selectedIssue=SCRUM-19) 
 
 Sprint 1
-![image](https://github.com/user-attachments/assets/4d8e3a69-744c-470a-b8d1-d9a75538787a)
+![image](https://github.com/user-attachments/assets/5f39acde-cafa-4fa4-9306-25b35624919c)
 
 ## **Avance de Historias de Usuario detalladas** 
 
