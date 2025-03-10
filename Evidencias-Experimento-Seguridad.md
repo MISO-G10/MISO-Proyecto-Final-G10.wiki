@@ -25,8 +25,32 @@ Para visualizarlos finalmente en la instancia
 
 <img width="896" alt="image" src="https://github.com/user-attachments/assets/8eaf0f25-80ef-42f4-9cbd-f0b901da871b" />
 
-Al analizar esta información se pudo evidenciar que
+A continuación se presentan ejemplos del 
+**Ejemplo de respuesta autenticación fallida - sin token autenticación**
+```json
+{
+    "msg": "Missing 'Bearer' type in 'Authorization' header. Expected 'Authorization: Bearer <JWT>'"
+}
 
+
+**Ejemplo de respuesta autenticación token expirado**
+
+```json
+{
+    "msg": "Token has expired"
+}
+
+**Ejemplo de respuesta autenticación token incorrecto**
+
+```json
+{
+    "msg": "Bad Authorization header. Expected 'Authorization: Bearer <JWT>'"
+}
+
+**Ejemplo de respuesta autenticación token correcto - sin nivel de acceso(rol) requerido para consulta inventarios**
+
+
+**Ejemplo de respuesta autenticación token correcto - con nivel de acceso(rol) requerido para consulta inventarios**
 
 
 
