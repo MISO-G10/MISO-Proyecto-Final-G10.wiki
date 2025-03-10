@@ -41,6 +41,7 @@ Al llamar esta API y proveer como información el username y password de un usua
 Es importante resaltar que se cuenta con una [base de datos de usuarios](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/blob/master/experimento-seguridad/Logger/users.csv) creada aleatoriamente, con un nivel de acceso para cada uno. El único nivel de acceso que permitirá a los usuarios acceder a la información del inventario será gestion_inventario
 
 **Gestion Inventarios Service - CONSULTA PRODUCTOS**
+
 Al llamar esta API, se espera que los encabezados contengan el token de acceso para lograr identificar al usuario y validar que tenga el nivel de acceso requerido. Internamente esto se hace cuando Gestion Inventarios llama al endpoint check_token del servicio IAM haciendo uso de JWT Manager. Si el token no está en el formato correcto, no existe o el usuario no cuenta con el nivel de acceso requerido se retorna un mensaje de error.
 <img width="829" alt="image" src="https://github.com/user-attachments/assets/35495d35-bdc8-4a81-a0c1-2c6d5d084d18" />
 
@@ -135,8 +136,12 @@ A continuación se presentan ejemplos de respuesta de los experimentos.
     }
 ]
 ```
+El archivo JSON con los resultados del experimento se encuentra disponible en el repositorio [en el siguiente link](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/blob/master/experimento-seguridad/Logger/log_experimento.json)
+
 ### Consulta a los servicios
 
 Al estar encendida la instancia GCP y los contenedores, se pueden hacer llamados a las API de los servicios IAM y Gestión Inventario mediante las colecciones y ambiente de Postman [disponibles en el repositorio](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/tree/master/experimento-seguridad)
 
 ### Análisis de resultados
+El análisis de los resultados se puede encontrar en [esta sección de la wiki](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/wiki/Semana-7-%E2%80%90-8#ejecuci%C3%B3n-de-los-experimentos-y-resultados )
+
