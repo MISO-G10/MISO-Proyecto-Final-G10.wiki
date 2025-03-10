@@ -1,3 +1,5 @@
+### Ejecución del experimento en GCP
+
 Se usó el servicio Cloud Engine de GCP para la ejecución del experimento. Se utilizó una instancia con las siguientes características
 
 <img width="941" alt="image" src="https://github.com/user-attachments/assets/65a6e528-2d22-4f23-ac5b-c6edbb85b387" />
@@ -25,7 +27,31 @@ Para visualizarlos finalmente en la instancia
 
 <img width="896" alt="image" src="https://github.com/user-attachments/assets/8eaf0f25-80ef-42f4-9cbd-f0b901da871b" />
 
+### Contexto del experimento
+
+El experimento cuenta con tres componentes: Los servicios IAM (Identity access manager) y Gestión Inventarios y el Logger que es un script encargado de ejecutar las pruebas.
+
+Las pruebas se centran en distintos componentes de los servicios
+
+**IAM Service - LOGIN**
+
+Al llamar esta API y proveer como información el username y password de un usuario, el servicio retornará el token de acceso JWT siempre y cuando la información coincida con la de la base de datos de usuarios.
+<img width="563" alt="image" src="https://github.com/user-attachments/assets/7764debd-59d5-4a97-bd81-062da6419438" />
+
+Es importante resaltar que se cuenta con una [base de datos de usuarios](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/blob/master/experimento-seguridad/Logger/users.csv) creada aleatoriamente, con un nivel de acceso para cada uno. El único nivel de acceso que permitirá a los usuarios acceder a la información del inventario será gestion_inventario
+
+**Gestion Inventarios Service - CONSULTA PRODUCTOS**
+Al llamar esta API, se espera que los encabezados contengan el token de acceso para lograr identificar al usuario y validar que tenga el nivel de acceso requerido. Internamente esto se hace cuando Gestion Inventarios llama al endpoint check_token del servicio IAM haciendo uso de JWT Manager. Si el token no está en el formato correcto, no existe o el usuario no cuenta con el nivel de acceso requerido se retorna un mensaje de error.
+<img width="829" alt="image" src="https://github.com/user-attachments/assets/35495d35-bdc8-4a81-a0c1-2c6d5d084d18" />
+
+
+Si el usuario cuenta con un token y nivel de acceso válidos el servicio retornará un listado de productos con su inventario que ha sido precargado en una base de datos para el experimento.
+
+### Ejemplos de respuesta
+
 A continuación se presentan ejemplos de respuesta de los experimentos.
+
+
 
 **Ejemplo de respuesta autenticación fallida - sin token autenticación**
 
@@ -109,6 +135,8 @@ A continuación se presentan ejemplos de respuesta de los experimentos.
     }
 ]
 ```
+### Consulta a los servicios
 
+Al estar encendida la instancia GCP y los contenedores, se pueden hacer llamados a las API de los servicios IAM y Gestión Inventario mediante las colecciones y ambiente de Postman [disponibles en el repositorio](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/tree/master/experimento-seguridad)
 
-
+### Análisis de resultados
