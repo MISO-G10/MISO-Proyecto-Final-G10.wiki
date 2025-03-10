@@ -28,11 +28,11 @@ Nota: evidencias en video se pueden revisar adicionalmente en el video del entre
 
 Nota: No se hicieron ajustes a la arquitectura entregada previamente ya que ambas hipótesis de los experimentos se cumplieron con la arquitectura propuesta.
 
-**Versión inicial del plan de trabajo Proyecto Final 2**
+## **Versión inicial del plan de trabajo Proyecto Final 2**
 
-[Ir al proyecto ej Jira](https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?selectedIssue=SCRUM-19) 
+[Ir al proyecto en Jira](https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?selectedIssue=SCRUM-19) 
 
-**Avance de Historias de Usuario detalladas** 
+## **Avance de Historias de Usuario detalladas** 
 
 [HUW02-Crear Fabricantes](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-19?atlOrigin=eyJpIjoiNTFjMDhjODRiNDkyNGMwY2E5YTNmMWRiODYxZGU2MWYiLCJwIjoiaiJ9) 
 
