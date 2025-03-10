@@ -52,7 +52,7 @@ Nota: No se hicieron ajustes a la arquitectura entregada previamente ya que amba
 ## **Historias de Arquitectura** 
 Las Historias de Arquitectura se pueden revisar en Jira en el listado "Backlog de Arquitectura"
 
-(Ir al Backlog)[https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?selectedIssue=SCRUM-1] 
+[Ir al Backlog](https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?selectedIssue=SCRUM-1) 
 
 ## Prototipos de navegación web/móvil. 
 
