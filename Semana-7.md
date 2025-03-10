@@ -30,8 +30,8 @@ Nota: No se hicieron ajustes a la arquitectura entregada previamente ya que amba
 
 **Versión inicial del plan de trabajo Proyecto Final 2**
 
-- Versión inicial del plan de trabajo para los sprints 1, 2 y 3 de Proyecto Final 2
-- Versión inicial del detalle de historias de usuario (funcional y arquitectura) refinadas para el Sprint 1 del Proyecto II
+**Versión inicial del plan de trabajo**
+https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?selectedIssue=SCRUM-19
 
 **Avance de Historias detalladas** 
 
