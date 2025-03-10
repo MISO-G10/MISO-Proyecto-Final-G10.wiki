@@ -25,8 +25,10 @@ Para visualizarlos finalmente en la instancia
 
 <img width="896" alt="image" src="https://github.com/user-attachments/assets/8eaf0f25-80ef-42f4-9cbd-f0b901da871b" />
 
-A continuación se presentan ejemplos del 
+A continuación se presentan ejemplos de respuesta de los experimentos.
+
 **Ejemplo de respuesta autenticación fallida - sin token autenticación**
+
 ```json
 {
     "msg": "Missing 'Bearer' type in 'Authorization' header. Expected 'Authorization: Bearer <JWT>'"
@@ -49,8 +51,56 @@ A continuación se presentan ejemplos del
 
 **Ejemplo de respuesta autenticación token correcto - sin nivel de acceso(rol) requerido para consulta inventarios**
 
+```json
+{
+    "mensaje": "El usuario no cuenta con el nivel de acceso requerido"
+}
 
 **Ejemplo de respuesta autenticación token correcto - con nivel de acceso(rol) requerido para consulta inventarios**
+
+```json
+[
+    {
+        "descripcion_producto": "Sport partner no take foreign bag.",
+        "inventario": 80,
+        "nombre": "necessary",
+        "producto_id": 1,
+        "sku": "1214140130735",
+        "ubicacion_inventario": "USS Cobb\nFPO AP 55871"
+    },
+    {
+        "descripcion_producto": "Current discussion wish two think mission.",
+        "inventario": 13,
+        "nombre": "those",
+        "producto_id": 2,
+        "sku": "0965701706821",
+        "ubicacion_inventario": "818 Woods Forge Suite 782\nMeganfort, PR 92518"
+    },
+    {
+        "descripcion_producto": "Life agent letter address.",
+        "inventario": 55,
+        "nombre": "hospital",
+        "producto_id": 3,
+        "sku": "1555765621810",
+        "ubicacion_inventario": "144 Anderson Walk\nPort Brittany, MD 99654"
+    },
+    {
+        "descripcion_producto": "Between blood public person focus.",
+        "inventario": 78,
+        "nombre": "start",
+        "producto_id": 4,
+        "sku": "1154293884171",
+        "ubicacion_inventario": "360 Kendra Dam\nNew Shelleyshire, MH 40022"
+    },
+    {
+        "descripcion_producto": "Begin write response term task five property page.",
+        "inventario": 23,
+        "nombre": "seven",
+        "producto_id": 5,
+        "sku": "8245285689973",
+        "ubicacion_inventario": "516 Nichole Valley Apt. 268\nCharlesview, DE 30164"
+    }
+]
 
 
 
