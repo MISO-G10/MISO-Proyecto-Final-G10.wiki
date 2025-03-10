@@ -37,12 +37,14 @@ A continuación se presentan ejemplos de respuesta de los experimentos.
 
 **Ejemplo de respuesta autenticación token expirado**
 
+
 ```json
 {
     "msg": "Token has expired"
 }
 
 **Ejemplo de respuesta autenticación token incorrecto**
+
 
 ```json
 {
@@ -51,12 +53,14 @@ A continuación se presentan ejemplos de respuesta de los experimentos.
 
 **Ejemplo de respuesta autenticación token correcto - sin nivel de acceso(rol) requerido para consulta inventarios**
 
+
 ```json
 {
     "mensaje": "El usuario no cuenta con el nivel de acceso requerido"
 }
 
 **Ejemplo de respuesta autenticación token correcto - con nivel de acceso(rol) requerido para consulta inventarios**
+
 
 ```json
 [
