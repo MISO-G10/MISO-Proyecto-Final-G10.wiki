@@ -26,17 +26,18 @@ Nota: evidencias en video se pueden revisar adicionalmente en el video del entre
 
 **Documento de arquitectura ajustado**
 
-No se hicieron ajustes a la arquitectura entregada previamente ya que ambas hipótesis de los experimentos se cumplieron con la arquitectura propuesta.
+Nota: No se hicieron ajustes a la arquitectura entregada previamente ya que ambas hipótesis de los experimentos se cumplieron con la arquitectura propuesta.
 
 **Versión inicial del plan de trabajo Proyecto Final 2**
 
 - Versión inicial del plan de trabajo para los sprints 1, 2 y 3 de Proyecto Final 2
 - Versión inicial del detalle de historias de usuario (funcional y arquitectura) refinadas para el Sprint 1 del Proyecto II
 
-**Avance de Historias detalladas**
+**Avance de Historias detalladas** 
+
 [HUW02-Crear Fabricantes](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-19?atlOrigin=eyJpIjoiNTFjMDhjODRiNDkyNGMwY2E5YTNmMWRiODYxZGU2MWYiLCJwIjoiaiJ9) 
 
-[HUW04-Registrar productos (Individual)](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-21?atlOrigin=eyJpIjoiMGMyOTllYzFkY2MxNDJlYzk1NGJiMGFiMTczYzExZDgiLCJwIjoiaiJ9)
+[HUW04-Registrar productos (Individual)](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-21?atlOrigin=eyJpIjoiMGMyOTllYzFkY2MxNDJlYzk1NGJiMGFiMTczYzExZDgiLCJwIjoiaiJ9) 
 
 ## Prototipos de navegación web/móvil. 
 
