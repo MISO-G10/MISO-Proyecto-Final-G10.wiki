@@ -30,8 +30,8 @@ Nota: No se hicieron ajustes a la arquitectura entregada previamente ya que amba
 
 **Versión inicial del plan de trabajo Proyecto Final 2**
 
-**Versión inicial del plan de trabajo**
-https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?selectedIssue=SCRUM-19
+- Versión inicial del plan de trabajo para los sprints 1, 2 y 3 de Proyecto Final 2
+- Versión inicial del detalle de historias de usuario (funcional y arquitectura) refinadas para el Sprint 1 del Proyecto II
 
 **Avance de Historias detalladas** 
 
@@ -40,6 +40,10 @@ https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/
 [HUW04-Registrar productos (Individual)](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-21?atlOrigin=eyJpIjoiMGMyOTllYzFkY2MxNDJlYzk1NGJiMGFiMTczYzExZDgiLCJwIjoiaiJ9) 
 
 [HUW05-Registrar productos (Masivo)](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-22)
+
+[HUW22-Registrar planes de venta](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-59?atlOrigin=eyJpIjoiMDRlNzY5MTljZmU1NDVkZmEzOTk2OWEwZmNiOGEzNjciLCJwIjoiaiJ9)
+
+[HUW22-Consultar inventario de productos en bodega](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-28?atlOrigin=eyJpIjoiNzZmZGJhYmIwZjA4NDllY2I1N2U1MWIwYWMwZGM5ODgiLCJwIjoiaiJ9)
 
 [HUW19-Crear vendedores](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-56)
 
