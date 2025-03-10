@@ -33,6 +33,7 @@ A continuación se presentan ejemplos de respuesta de los experimentos.
 {
     "msg": "Missing 'Bearer' type in 'Authorization' header. Expected 'Authorization: Bearer <JWT>'"
 }
+```
 
 
 **Ejemplo de respuesta autenticación token expirado**
@@ -42,6 +43,7 @@ A continuación se presentan ejemplos de respuesta de los experimentos.
 {
     "msg": "Token has expired"
 }
+```
 
 **Ejemplo de respuesta autenticación token incorrecto**
 
@@ -50,7 +52,7 @@ A continuación se presentan ejemplos de respuesta de los experimentos.
 {
     "msg": "Bad Authorization header. Expected 'Authorization: Bearer <JWT>'"
 }
-
+```
 **Ejemplo de respuesta autenticación token correcto - sin nivel de acceso(rol) requerido para consulta inventarios**
 
 
@@ -58,6 +60,7 @@ A continuación se presentan ejemplos de respuesta de los experimentos.
 {
     "mensaje": "El usuario no cuenta con el nivel de acceso requerido"
 }
+```
 
 **Ejemplo de respuesta autenticación token correcto - con nivel de acceso(rol) requerido para consulta inventarios**
 
@@ -105,6 +108,7 @@ A continuación se presentan ejemplos de respuesta de los experimentos.
         "ubicacion_inventario": "516 Nichole Valley Apt. 268\nCharlesview, DE 30164"
     }
 ]
+```
 
 
 
