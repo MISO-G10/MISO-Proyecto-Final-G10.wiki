@@ -23,7 +23,6 @@ Nota: evidencias en video se pueden revisar adicionalmente en el video del entre
 **Resultados y Análisis del Experimento de Seguridad:**
 [Resultados-Experimentación-Seguridad.pptx.pdf](https://github.com/user-attachments/files/19153821/Resultados-Experimentacion-Seguridad.pptx.pdf)
 
-
 **Documento de arquitectura ajustado**
 
 Nota: No se hicieron ajustes a la arquitectura entregada previamente ya que ambas hipótesis de los experimentos se cumplieron con la arquitectura propuesta.
@@ -49,6 +48,10 @@ Nota: No se hicieron ajustes a la arquitectura entregada previamente ya que amba
 [HUM03 - Listar pedidos realizados](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-35?atlOrigin=eyJpIjoiOGZlY2E2MDE0YzY1NDBmMjkyNWYxYWEzY2JiOTdkZmIiLCJwIjoiaiJ9) 
 
 [HUM04-Ver detalle de pedido realizado](https://miso-uniandes-team-10.atlassian.net/browse/SCRUM-36?atlOrigin=eyJpIjoiMzg1NjdhNmZjYmU4NDcwNWI5MjBiMDVkNzI2NmU5M2MiLCJwIjoiaiJ9) 
+
+## **Historias de Arquitecturas** 
+Las Historias de Arquitectura se pueden revisar en Jira en el listado "Backlog de Arquitectura"
+https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?selectedIssue=SCRUM-1
 
 ## Prototipos de navegación web/móvil. 
 
