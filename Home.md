@@ -1,4 +1,4 @@
-# Proyecto final 1
+# Proyecto final 1 - CCP Gestión
 ## Grupo 10 - Integrantes
 | Nombre| Correo|
 | ----------- | ----------- |
