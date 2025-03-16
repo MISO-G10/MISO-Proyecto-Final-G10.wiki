@@ -1,4 +1,4 @@
-## Modelos de arquitectura con patrones, tácticas y estilos de arquitectura
+### Modelos de arquitectura con patrones, tácticas y estilos de arquitectura
 [Ir al documento](https://github.com/user-attachments/files/18818509/TacticasArquitectura.-.G10.pptx)
 
 
