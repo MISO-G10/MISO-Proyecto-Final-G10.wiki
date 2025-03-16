@@ -6,7 +6,7 @@
 
 ## Presentación del prototipo web/móvil final
 
-[Documento - Manual de usuario Prototipo Móvil](xxxx) 
+[Documento - Manual de usuario Prototipo Móvil](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/wiki/Documento-%E2%80%90-Manual-de-usuario-Prototipo-M%C3%B3vil) 
 
 [Documento - Manual de usuario Prototipo Web](xxxxx)
 
