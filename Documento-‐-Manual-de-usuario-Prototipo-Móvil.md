@@ -1,9 +1,5 @@
 # Guía de Usuario: Aplicación Móvil CCP para Clientes
 
-## Introducción
-
-Bienvenido a la aplicación móvil de CCP, diseñada para facilitar la gestión de pedidos para clientes como tiendas, supermercados y grandes superficies. Esta guía le ayudará a entender las principales funcionalidades disponibles en la aplicación.
-
 ## Inicio de Sesión y Registro
 
 ### Pantalla de Inicio de Sesión
@@ -37,49 +33,47 @@ Bienvenido a la aplicación móvil de CCP, diseñada para facilitar la gestión 
 - Verá resultados una vez presione en buscar
 
 ### Catálogo de Productos
+<img src="https://github.com/user-attachments/assets/199aac26-0cbd-4a5e-a980-bd00c60318a8" width="200"/>
+
 - Navegue por las diferentes categorías de productos
 - Vea imágenes, precios y descripciones de los productos disponibles
 - Los productos recomendados se muestran en una sección destacada
 - Pulse sobre un producto para ver más detalles
 
 ### Creación de Pedidos
+<img src="https://github.com/user-attachments/assets/41409b31-8903-4eee-bc4f-515a3bbdd1ff" width="200"/>
+
 - Seleccione los productos que desea comprar
 - Indique la cantidad requerida para cada producto
-- Verifique la disponibilidad en tiempo real
 - Revise el resumen del pedido antes de confirmar
-- Pulse "Confirmar pedido" para finalizar la compra
-
-### Gestión de Órdenes
-- Consulte sus órdenes activas en la sección "Órdenes"
-- Cada orden muestra un ID único (ejemplo: Orden #001, Orden #002, etc.)
-- Vea el estado de cada pedido (Pendiente, En proceso, Cancelado, etc.)
-- Pulse sobre una orden específica para ver los detalles completos
+- Pulse "Hacer pedido" para finalizar la compra
 
 ### Carrito de Compras
+<img src="https://github.com/user-attachments/assets/a9f4e58e-af69-4140-bf59-0e0f9f576c03" width="200"/>
+
 - Vea todos los productos añadidos a su carrito
 - Modifique cantidades o elimine productos
 - Revise el subtotal de su compra
 - Consulte información detallada de cada producto
 - Finalice la compra cuando esté listo
 
-### Seguimiento de Entregas
-- Consulte las fechas y horas estimadas de entrega
-- Verifique qué productos están incluidos en cada entrega
-- Reciba notificaciones sobre cambios en el estado de su pedido
-- Confirme la recepción de productos cuando sean entregados
+### Gestión de Órdenes
+<img src="https://github.com/user-attachments/assets/d5a24928-eba7-42ab-8006-97696da856b7" width="200"/>
+<img src="https://github.com/user-attachments/assets/bb992622-a2ec-4177-aee7-8c4258950d33" width="200"/>
+
+- Consulte sus órdenes activas en la sección "Órdenes"
+- Cada orden muestra un ID único (ejemplo: Orden #001, Orden #002, etc.)
+- Vea el estado de cada pedido (Pendiente, En proceso, Cancelado, etc.)
+- Pulse sobre una orden específica para ver los detalles completos
+
 
 ## Barra de Navegación
+<img src="https://github.com/user-attachments/assets/f35b8eba-8d75-40a3-bec8-ebbcc54621d6" width="200"/>
 
 La barra de navegación en la parte inferior de la pantalla le permite acceder rápidamente a:
 - Inicio/Catálogo
-- Búsqueda
 - Órdenes
-- Perfil/Cuenta
-
-## Soporte y Ayuda
-
-Si encuentra algún problema o tiene preguntas sobre el uso de la aplicación, puede contactar con el soporte técnico de CCP a través de la sección de ayuda en su perfil.
+- Carrito
 
 ---
 
-Esta guía cubre las funcionalidades básicas de la aplicación móvil CCP para clientes. A medida que utilice la aplicación, descubrirá más características diseñadas para hacer su experiencia de compra más eficiente y satisfactoria.
