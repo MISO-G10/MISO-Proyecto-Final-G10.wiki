@@ -5,7 +5,9 @@
 [Historias de usuario Sprint I](https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
 
 ## Presentación del prototipo web/móvil final
-[Documento - Manual de usuario Prototipo Móvil](xxxx)
+
+[Documento - Manual de usuario Prototipo Móvil](xxxx) 
+
 [Documento - Manual de usuario Prototipo Web](xxxx)
 
 ## Documento de lecciones aprendidas Proyecto I  
