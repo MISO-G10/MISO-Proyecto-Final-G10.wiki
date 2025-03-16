@@ -16,5 +16,5 @@
 ## Plan de trabajo y tablero cerrados
 [Kanban del proyecto](https://github.com/users/pbohorqueza/projects/6)
 
-## Video con evidencias
+## Video
 [Link al video](xxxxx)
