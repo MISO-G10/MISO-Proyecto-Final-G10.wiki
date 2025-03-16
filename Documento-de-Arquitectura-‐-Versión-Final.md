@@ -15,6 +15,10 @@ Nota: La imagen fue subida en alta resolución. Puede hacer click derecho y abri
 
 ![Modelo de información](https://github.com/user-attachments/assets/aad72c2e-50f5-46c1-b485-5597e6b4ad0c)
 
-### Modelo de despliegue - vista ampliada
-![Modelo de despliegue](https://github.com/user-attachments/assets/449e90bf-f92f-46d6-a554-f2e9d45212ee) 
-[Link vista ampliada DrawIO](https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=sharing)
+### Modelo de despliegue - vista ampliada 
+
+Nota: La imagen fue subida en alta resolución. Puede hacer click derecho y abrir la imagen en una ventana nueva o descargar la imagen.
+
+![Modelo de despliegue](https://github.com/user-attachments/assets/7d2c2b52-edf1-47fa-a9c1-cf26e38cd498)
+
+[Link DrawIO](https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=sharing)
