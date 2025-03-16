@@ -8,7 +8,7 @@
 
 [Documento - Manual de usuario Prototipo Móvil](xxxx) 
 
-[Documento - Manual de usuario Prototipo Web](xxxx)
+[Documento - Manual de usuario Prototipo Web](xxxxx)
 
 ## Documento de lecciones aprendidas Proyecto I  
 [Documento lecciones aprendidas](xxxx)
