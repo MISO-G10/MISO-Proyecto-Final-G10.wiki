@@ -2,7 +2,9 @@
 [Ir al documento](https://github.com/user-attachments/files/18818509/TacticasArquitectura.-.G10.pptx)
 
 
-### Modelo de componentes - vista ampliada
+### Modelo de componentes - vista ampliada 
+
+Nota: La imagen fue subida en alta resolución. Puede hacer click derecho y abrir la imagen en una ventana nueva o descargar la imagen.
 
 ![Diagrama de componentes](https://github.com/user-attachments/assets/4d06a0ec-ab7a-499c-b685-026cbc9858e6)
 
