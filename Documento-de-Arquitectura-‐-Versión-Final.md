@@ -1,0 +1,10 @@
+### Modelo de componentes V3 - vista ampliada
+
+![Diagrama de componentes V3 drawio](https://github.com/user-attachments/assets/4d06a0ec-ab7a-499c-b685-026cbc9858e6)
+
+### Modelo de información - vista ampliada
+![Modelo de información](https://github.com/user-attachments/assets/aad72c2e-50f5-46c1-b485-5597e6b4ad0c)
+
+### Modelo de despliegue - vista ampliada
+![Modelo de despliegue](https://github.com/user-attachments/assets/449e90bf-f92f-46d6-a554-f2e9d45212ee) 
+[Link vista ampliada](https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=sharing)
