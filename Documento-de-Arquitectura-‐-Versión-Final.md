@@ -1,6 +1,8 @@
 ### Modelos de arquitectura con patrones, tácticas y estilos de arquitectura
 [Ir al documento](https://github.com/user-attachments/files/18818509/TacticasArquitectura.-.G10.pptx)
 
+### Diagrama de contexto
+![Diagrama de contexto](https://github.com/user-attachments/assets/7ebfc2d7-9bd6-4cfd-a896-62ebfa94c97c)
 
 ### Modelo de componentes - vista ampliada 
 
@@ -22,3 +24,7 @@ Nota: La imagen fue subida en alta resolución. Puede hacer click derecho y abri
 ![Modelo de despliegue](https://github.com/user-attachments/assets/7d2c2b52-edf1-47fa-a9c1-cf26e38cd498)
 
 [Link DrawIO](https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=sharing)
+
+### Diagrama de dominio
+
+![Diagrama de dominio](https://github.com/user-attachments/assets/76f77bc6-97fe-45aa-9ea7-d88eb1fcce1e)
