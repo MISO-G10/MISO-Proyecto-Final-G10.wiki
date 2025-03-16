@@ -7,4 +7,4 @@
 
 ### Modelo de despliegue - vista ampliada
 ![Modelo de despliegue](https://github.com/user-attachments/assets/449e90bf-f92f-46d6-a554-f2e9d45212ee) 
-[Link vista ampliada](https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=sharing)
+[Link vista ampliada DrawIO](https://drive.google.com/file/d/1DgwCGhC6unPfYntyBci35a2N6mA8OWLv/view?usp=sharing)
