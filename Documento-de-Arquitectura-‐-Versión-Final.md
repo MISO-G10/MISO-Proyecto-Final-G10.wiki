@@ -27,4 +27,6 @@ Nota: La imagen fue subida en alta resolución. Puede hacer click derecho y abri
 
 ### Diagrama de dominio
 
+Nota: La imagen fue subida en alta resolución. Puede hacer click derecho y abrir la imagen en una ventana nueva o descargar la imagen.
+
 ![Diagrama de dominio](https://github.com/user-attachments/assets/76f77bc6-97fe-45aa-9ea7-d88eb1fcce1e)
