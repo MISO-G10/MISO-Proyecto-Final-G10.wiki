@@ -14,8 +14,6 @@
 
 
 
-)
-
 ## Documento de lecciones aprendidas Proyecto I  
 [Lecciones Aprendidas.pdf](https://github.com/user-attachments/files/19276415/Lecciones.Aprendidas.pdf)
 
