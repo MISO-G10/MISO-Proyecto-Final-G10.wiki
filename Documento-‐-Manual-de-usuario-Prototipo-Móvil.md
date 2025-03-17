@@ -1,4 +1,4 @@
-# Guía de Usuario: Aplicación Móvil CCP para Clientes
+# Manual de Usuario: Aplicación Móvil CCP para Clientes
 
 ## Inicio de Sesión y Registro
 
@@ -79,7 +79,7 @@ La barra de navegación en la parte inferior de la pantalla le permite acceder r
 
 ---
 
-# Guía de Usuario: Aplicación Móvil CCP para Vendedores
+# Manual de Usuario: Aplicación Móvil CCP para Vendedores
 
 ## Inicio de Sesión
 <img src="https://github.com/user-attachments/assets/1ae320b8-d141-46d4-b70d-0ccc8e1d03a6" width="200"/>
