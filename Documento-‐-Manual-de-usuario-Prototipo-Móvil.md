@@ -154,7 +154,7 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
 - Modifique cantidades de productos existentes
 - Añada nuevos productos al pedido
 - Vea el total actualizado
-- Confirme los cambios mediante el botón "Confirmar"
+- Confirme los cambios mediante el botón "Actualizar"
 
 ### Consulta de Órdenes
 <img src="https://github.com/user-attachments/assets/b4d70c22-8f86-42f5-9706-f3b3d278dc7c" width="200"/>
