@@ -33,7 +33,9 @@
 - Verá resultados una vez presione en buscar
 
 ### Catálogo de Productos
+<img src="https://github.com/user-attachments/assets/57340e8c-b16f-4d93-acdc-e135bfcbc1fc" width="200"/>
 <img src="https://github.com/user-attachments/assets/199aac26-0cbd-4a5e-a980-bd00c60318a8" width="200"/>
+<img src="https://github.com/user-attachments/assets/917dfa2c-3e35-438c-9eab-2dbda5676806" width="200"/>
 
 - Navegue por las diferentes categorías de productos
 - Vea imágenes, precios y descripciones de los productos disponibles
@@ -160,7 +162,6 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
 - Visualice las órdenes creadas (Ej: Orden #002)
 - Estado actual de cada pedido
 - Detalle completo con productos solicitados
-- Opción para cancelar o modificar pedidos según su estado
 
 ## Herramientas de Análisis
 
@@ -194,6 +195,7 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
 
 ### Catálogo de Productos
 <img src="https://github.com/user-attachments/assets/f23a05b7-3c33-4671-887c-5990f6cd20e2" width="200"/>
+<img src="https://github.com/user-attachments/assets/253ca949-aa31-445c-852a-f244da61296c" width="200"/>
 
 - Navegue por las diferentes categorías de productos
 - Visualice imágenes, precios y disponibilidad
