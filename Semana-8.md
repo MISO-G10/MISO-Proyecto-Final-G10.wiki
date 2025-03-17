@@ -7,9 +7,7 @@
 ## Presentación del prototipo web/móvil final
 
 ### Web
-- [Documento - Manual de usuario Prototipo Web](
-[Manual de usuario web CCP.pdf](https://github.com/user-attachments/files/19277247/Manual.de.usuario.web.CCP.pdf)
-)
+- [Documento - Manual de usuario Prototipo Web](https://github.com/user-attachments/files/19277247/Manual.de.usuario.web.CCP.pdf)
 
 - [Prototipo final web](https://www.figma.com/proto/JporuTX8ayYkPDGs9W8MwZ/CCP-Gestion-Prototipos?node-id=48-1069&p=f&t=TeRshWeRdH2VL6uP-1&scaling=min-zoom&content-scaling=fixed&page-id=16%3A206&starting-point-node-id=48%3A1069)
 
