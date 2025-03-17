@@ -114,7 +114,6 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
 - Lista completa de clientes a visitar en el día
 - Para cada tienda se muestra:
   - Nombre del cliente
-  - Dirección
   - Horario recomendado de visita
 - Puede filtrar la lista por diferentes criterios
 - Opción para crear un nuevo pedido directamente desde esta pantalla
@@ -130,6 +129,8 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
   - Registrar visita
   - Capturar fotos/vídeos
   - Crear pedido
+  - Recomendaciones
+
 
 ## Creación y Gestión de Pedidos
 
