@@ -16,6 +16,8 @@
 - [Prototipo final - Cliente](https://www.figma.com/proto/JporuTX8ayYkPDGs9W8MwZ/CCP-Gestion-Prototipos?page-id=16%3A207&node-id=25-1423&viewport=305%2C87%2C0.3&t=YEdK1eYr5lmHfQfV-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=25%3A1423&show-proto-sidebar=1)
 - [Prototipo final - Ventas](https://www.figma.com/proto/JporuTX8ayYkPDGs9W8MwZ/CCP-Gestion-Prototipos?page-id=16%3A207&node-id=124-2647&viewport=305%2C87%2C0.3&t=YEdK1eYr5lmHfQfV-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=124%3A2647&show-proto-sidebar=1)
 
+### Manual documentación técnica prototipo móvil y web.
+[Manual técnico prototipos Web y Movil.pdf](https://github.com/user-attachments/files/19276843/Manual.tecnico.prototipos.Web.y.Movil.pdf)
 
 ## Documento de lecciones aprendidas Proyecto I  
 [Lecciones Aprendidas.pdf](https://github.com/user-attachments/files/19276415/Lecciones.Aprendidas.pdf)
