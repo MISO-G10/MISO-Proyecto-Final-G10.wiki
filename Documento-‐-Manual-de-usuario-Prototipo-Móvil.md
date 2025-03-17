@@ -1,4 +1,4 @@
-# Manual de Usuario: Aplicación Móvil CCP para Clientes
+# Manual de Usuario: Aplicación Móvil CCP para Clientes (Tenderos)
 
 ## Inicio de Sesión y Registro
 
