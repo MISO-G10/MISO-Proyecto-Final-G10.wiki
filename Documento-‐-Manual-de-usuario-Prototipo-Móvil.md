@@ -51,9 +51,11 @@ Explore el inventario completo de CCP organizado por categorías. Visualice imá
 ### Creación de pedidos
 Seleccione productos, especifique cantidades y verifique disponibilidad. Revise el resumen antes de confirmar, con cálculo automático de subtotales, impuestos y total.
 
+<img src="https://github.com/user-attachments/assets/f5eb3a91-8a24-43b1-8012-a07ff283bbd3" width="200"/>
 <img src="https://github.com/user-attachments/assets/41409b31-8903-4eee-bc4f-515a3bbdd1ff" width="200"/>
 
 - Seleccione los productos que desea comprar
+- Diríjase al carrito
 - Indique la cantidad requerida para cada producto
 - Revise el resumen del pedido antes de confirmar
 - Pulse "Hacer pedido" para finalizar la compra
