@@ -94,6 +94,8 @@ La barra de navegación en la parte inferior de la pantalla le permite acceder r
 # Manual de Usuario: Aplicación Móvil CCP para Vendedores
 
 ## Inicio de Sesión
+Acceda a la aplicación ingresando sus credenciales. La pantalla incluye campos para correo y contraseña, con opciones de ayuda si tiene problemas para ingresar al sistema.
+
 <img src="https://github.com/user-attachments/assets/1ae320b8-d141-46d4-b70d-0ccc8e1d03a6" width="200"/>
 
 - Ingrese su correo electrónico y contraseña en los campos correspondientes
@@ -106,31 +108,31 @@ La barra de navegación en la parte inferior de la pantalla le permite acceder r
 La pantalla inicial muestra un resumen de su actividad diaria con varias secciones:
 
 ### Ruta de hoy
-- Visualice su ruta de visitas del día
-- Vea el número de clientes pendientes por visitar
-- Acceda a detalles adicionales mediante el ícono de información
+Visualice y organice su itinerario diario de visitas. Muestra el número de clientes pendientes y permite acceder a información detallada sobre cada punto de su ruta.
 
 ### Resumen del día
-- Visualice el número de pedidos realizados
-- Consulte el valor total facturado hasta el momento
+Control visual de su desempeño diario, mostrando métricas clave como número de pedidos realizados y valor total facturado hasta el momento actual.
 
-### Procesos Claves
+### Acciones pendientes
 - **Tiendas para visitar**: Acceso rápido a la lista de clientes programados
 - **Entregar productos**: Gestión de entregas pendientes
 
 ## Gestión de Clientes y Visitas
 
 ### Tiendas por visitar
+Lista organizada de clientes programados para el día, con datos de contacto, dirección y horarios recomendados. Incluye opción para crear pedidos directamente.
+
 <img src="https://github.com/user-attachments/assets/a1433306-982f-48a9-bccd-c5ab4b2421f7" width="200"/>
 
 - Lista completa de clientes a visitar en el día
 - Para cada tienda se muestra:
   - Nombre del cliente
   - Horario recomendado de visita
-- Puede filtrar la lista por diferentes criterios
-- Opción para crear un nuevo pedido directamente desde esta pantalla
+- Opción para cancelar visita
 
 ### Detalle de visita / Detalle de cliente
+Información completa del cliente seleccionado con historial de pedidos y opciones para registrar la visita, capturar material multimedia o crear nuevas órdenes.
+
 <img src="https://github.com/user-attachments/assets/0eee28ae-b4bd-47b7-a720-d2f8363b07f1" width="200"/>
 
 
@@ -147,13 +149,15 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
 ## Creación y Gestión de Pedidos
 
 ### Nuevo Pedido
+Interfaz para seleccionar productos y cantidades con verificación de disponibilidad en tiempo real. Incluye cálculo automático de valores totales y confirmación.
+
 <img src="https://github.com/user-attachments/assets/cb059180-a1a6-4ad0-af0d-102e9032db32" width="200"/>
 
 - Seleccione el cliente destinatario del pedido
-- Busque productos mediante el buscador integrado
+- Busque productos a través del buscador
 - Para cada producto puede:
   - Seleccionar la cantidad
-  - Ver disponibilidad en tiempo real
+  - Ver disponibilidad
   - Añadir o quitar unidades mediante los botones +/-
 - Revise el resumen del pedido con:
   - Subtotal
@@ -161,6 +165,8 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
   - Total
 
 ### Actualizar Pedido
+Modificar órdenes existentes, ajustar cantidades o añadir nuevos productos, con actualización instantánea del valor total antes de confirmar cambios.
+
 <img src="https://github.com/user-attachments/assets/080ff741-1e17-4184-8069-6117377257a3" width="200"/>
 
 - Modifique cantidades de productos existentes
@@ -169,6 +175,8 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
 - Confirme los cambios mediante el botón "Actualizar"
 
 ### Consulta de Órdenes
+Visualización de pedidos creados con su estado actual y detalle completo de productos solicitados. 
+
 <img src="https://github.com/user-attachments/assets/b4d70c22-8f86-42f5-9706-f3b3d278dc7c" width="200"/>
 <img src="https://github.com/user-attachments/assets/d2824d29-0b92-4bc0-9506-ab194bbc0cf6" width="200"/>
 
@@ -179,6 +187,8 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
 ## Herramientas de Análisis
 
 ### Captura de Video
+Función para grabar videos de la distribución de productos en tiendas. Interfaz simple con controles básicos para documentar la disposición del local comercial.
+
 <img src="https://github.com/user-attachments/assets/d0c02d77-685b-42c9-a04f-850a4695f084" width="200"/>
 
 - Grabe videos de la distribución de la tienda
@@ -187,6 +197,8 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
 - Esta información se utiliza para el algoritmo de recomendación
 
 ### Recomendaciones
+Sugerencias personalizadas basadas en análisis de cada cliente, mostrando productos recomendados según el perfil y características de estos.
+
 <img src="https://github.com/user-attachments/assets/8336179a-18bd-4d3e-aded-13b138e0c78a" width="200"/>
 
 
@@ -195,6 +207,7 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
 - Información detallada de cada recomendación
 
 ## Agenda de Visitas
+Programar o modificar visitas a clientes, permitiendo seleccionar fecha, hora y añadir notas relevantes para optimizar la planificación.
 
 ### Agendar/Editar Visita
 <img src="https://github.com/user-attachments/assets/52274907-7f2c-4270-a06c-d227ac06b01b" width="200"/>
@@ -207,6 +220,8 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
 ## Catálogo y Búsqueda
 
 ### Catálogo de Productos
+Explorador completo del portafolio de productos CCP, organizado por categorías con imágenes, precios y disponibilidad actualizada para consulta rápida.
+
 <img src="https://github.com/user-attachments/assets/f23a05b7-3c33-4671-887c-5990f6cd20e2" width="200"/>
 <img src="https://github.com/user-attachments/assets/253ca949-aa31-445c-852a-f244da61296c" width="200"/>
 
@@ -215,6 +230,8 @@ La pantalla inicial muestra un resumen de su actividad diaria con varias seccion
 - Acceda a detalles completos de cada producto
 
 ### Búsqueda
+Localizar productos específicos para afinar resultados según necesidades particulares.
+
 <img src="https://github.com/user-attachments/assets/f1c79cf8-f0b2-4096-b975-373e57b56302" width="200"/>
 <img src="https://github.com/user-attachments/assets/08fc6208-6d35-4e9e-b1bc-a8ba40a7e3ca" width="200"/>
 
