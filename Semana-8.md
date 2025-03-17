@@ -11,7 +11,8 @@
 [Documento - Manual de usuario Prototipo Web](xxxxx)
 
 ## Documento de lecciones aprendidas Proyecto I  
-[Documento lecciones aprendidas](xxxx)
+[Lecciones Aprendidas.pdf](https://github.com/user-attachments/files/19276415/Lecciones.Aprendidas.pdf)
+
 
 ## Plan de trabajo y tablero cerrados
 [Kanban del proyecto](https://github.com/users/pbohorqueza/projects/6)
