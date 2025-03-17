@@ -8,7 +8,11 @@
 
 [Documento - Manual de usuario Prototipo Móvil](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/wiki/Documento-%E2%80%90-Manual-de-usuario-Prototipo-M%C3%B3vil) 
 
-[Documento - Manual de usuario Prototipo Web](xxxxx)
+[Documento - Manual de usuario Prototipo Web](
+[Manual de usuario web CCP.pdf](https://github.com/user-attachments/files/19276468/Manual.de.usuario.web.CCP.pdf)
+
+
+)
 
 ## Documento de lecciones aprendidas Proyecto I  
 [Lecciones Aprendidas.pdf](https://github.com/user-attachments/files/19276415/Lecciones.Aprendidas.pdf)
