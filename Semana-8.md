@@ -27,4 +27,4 @@
 [Kanban del proyecto](https://github.com/users/pbohorqueza/projects/6)
 
 ## Video
-[Link al video](xxxxx)
+[Link al video](https://uniandes.voicethread.com/myvoice/thread/30142862)
