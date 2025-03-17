@@ -3,6 +3,7 @@
 ## Inicio de Sesión y Registro
 
 ### Pantalla de Inicio de Sesión
+Permite acceder a la aplicación con sus credenciales. Incluye campos para correo y contraseña, con opciones para recuperar acceso o crear una nueva cuenta si no está registrado.
 
 <img src="https://github.com/user-attachments/assets/03338b58-caa7-43e3-8f60-924d35ad1fb0" alt="Pantalla de Inicio de Sesión" width="200"/>
 
@@ -12,6 +13,7 @@
 - Si no tiene cuenta, puede crear una nueva con la opción "Registrarse"
 
 ### Pantalla de Registro
+Formulario para crear una nueva cuenta en el sistema. Complete sus datos personales, defina su contraseña y acceda a todas las funcionalidades de la aplicación tras completar el registro.
 
 <img src="https://github.com/user-attachments/assets/ad4ea404-2ad3-4a58-8cdc-f207c87161bc" alt="Pantalla de Registro" width="200"/>
 
@@ -24,6 +26,8 @@
 ## Funcionalidades Principales
 
 ### Búsqueda de Productos
+Localice rápidamente productos mediante el buscador. Escriba el nombre del producto y vea resultados instantáneos para encontrar exactamente lo que necesita.
+
 <img src="https://github.com/user-attachments/assets/57340e8c-b16f-4d93-acdc-e135bfcbc1fc" width="200"/>
 <img src="https://github.com/user-attachments/assets/adb120c3-2001-435a-a608-4b88956517dd" width="200"/>
 <img src="https://github.com/user-attachments/assets/f5eb3a91-8a24-43b1-8012-a07ff283bbd3" width="200"/>
@@ -33,6 +37,8 @@
 - Verá resultados una vez presione en buscar
 
 ### Catálogo de Productos
+Explore el inventario completo de CCP organizado por categorías. Visualice imágenes, precios y disponibilidad de cada producto, con recomendaciones personalizadas para su negocio.
+
 <img src="https://github.com/user-attachments/assets/57340e8c-b16f-4d93-acdc-e135bfcbc1fc" width="200"/>
 <img src="https://github.com/user-attachments/assets/199aac26-0cbd-4a5e-a980-bd00c60318a8" width="200"/>
 <img src="https://github.com/user-attachments/assets/917dfa2c-3e35-438c-9eab-2dbda5676806" width="200"/>
@@ -42,7 +48,9 @@
 - Los productos recomendados se muestran en una sección destacada
 - Pulse sobre un producto para ver más detalles
 
-### Creación de Pedidos
+### Creación de pedidos
+Seleccione productos, especifique cantidades y verifique disponibilidad. Revise el resumen antes de confirmar, con cálculo automático de subtotales, impuestos y total.
+
 <img src="https://github.com/user-attachments/assets/41409b31-8903-4eee-bc4f-515a3bbdd1ff" width="200"/>
 
 - Seleccione los productos que desea comprar
@@ -51,6 +59,8 @@
 - Pulse "Hacer pedido" para finalizar la compra
 
 ### Carrito de Compras
+Gestione los productos seleccionados antes de finalizar su compra. Ajuste cantidades, elimine productos o añada nuevos artículos con actualización automática del valor total.
+
 <img src="https://github.com/user-attachments/assets/a9f4e58e-af69-4140-bf59-0e0f9f576c03" width="200"/>
 
 - Vea todos los productos añadidos a su carrito
@@ -60,6 +70,8 @@
 - Finalice la compra cuando esté listo
 
 ### Gestión de Órdenes
+Monitoree todos sus pedidos activos con identificación única. Visualice el estado actual de cada orden y acceda a detalles completos con solo un toque.
+
 <img src="https://github.com/user-attachments/assets/d5a24928-eba7-42ab-8006-97696da856b7" width="200"/>
 <img src="https://github.com/user-attachments/assets/bb992622-a2ec-4177-aee7-8c4258950d33" width="200"/>
 
