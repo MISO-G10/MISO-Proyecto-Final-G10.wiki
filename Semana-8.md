@@ -1,5 +1,5 @@
 ## Documento final de arquitectura Proyecto I
-[Documento final de arquitectura](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/wiki/Documento-de-Arquitectura-%E2%80%90-Versi%C3%B3n-Final)
+[Documento final de arquitectura](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/wiki/Documento-de-Arquitectura-%E2%80%90-Versi%C3%B3n-Final-%E2%80%90-CCP-Gesti%C3%B3n)
 
 ## Historias de usuario detalladas del Sprint 1 del Proyecto Final II
 [Historias de usuario Sprint I](https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
