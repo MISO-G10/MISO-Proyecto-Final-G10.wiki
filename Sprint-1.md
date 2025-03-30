@@ -1,0 +1,33 @@
+
+# Flujo de trabajo y estrategia de versionamiento
+
+Para este proyecto nos basaremos en GitFlow para el manejo de versiones y el flujo de trabajo.
+
+![GitFlow](https://github.com/user-attachments/assets/1a6eeac3-6836-4c7c-b5d7-bd9f1af3294a)
+
+Haremos uso de GitHub Actions para ejecutar las pruebas unitarias Web, Mobile y del Backend ya que todo se maneja desde el mismo repositorio. Esta ejecución se hará desde el archivo ci_pipeline.yml
+
+Cada historia tendrá una rama feature asociada, una vez terminado la persona responsable creará un pull request hacia develop, se validarán las pruebas y si son ejecutadas exitosamente, el desarrollador podrá hacer merge. Una vez las funcionalidades hayan sido probadas exitosamente en develop de acuerdo a nuestro plan de pruebas, y el equipo esté listo para entregar las funcionalidades se creará un pull request de develop hacia una rama temporal release, se ejecutarán las pruebas y una vez se tenga la aprobación final de acuerdo a nuestro plan de pruebas se creará un pull request hacia master para ejecutar las funcionalidades en producción.
+
+
+# Burndown Chart
+
+## Semana 1
+<img width="1083" alt="image" src="https://github.com/user-attachments/assets/2281dc2e-2cdb-43a8-9787-208080762b48" />
+<img width="1049" alt="image" src="https://github.com/user-attachments/assets/623f3dc3-bc89-43f8-8e16-07ab70e08e1b" />
+
+## Semana 2
+
+
+# Velocity Chart
+Se calculará con base en los resultados en el cierre del sprint 1 (Semana 2)
+
+# Value Chart
+El siguiente cuadro se calculó con base en los valores asignados a cada historia en el campo "business value estimate" que determinan qué tan valiosa es una historia para el negocio en escala de 1 a 5. El diagrama muestra el avance semana a semana en cuanto a lo completado.
+[Business Value Historias MVP](https://miso-uniandes-team-10.atlassian.net/issues/?filter=10001)
+
+## Semana 1
+![WhatsApp Image 2025-03-30 at 5 19 18 PM](https://github.com/user-attachments/assets/0a1d7fcd-749d-44e7-875d-0a9e14ae0b4e)
+
+
+## Semana 2
