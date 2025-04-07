@@ -38,3 +38,6 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 ## Semana 2
 <img width="813" alt="valor-negocio-sprint-1" src="https://github.com/user-attachments/assets/377f6b45-88f1-4bdc-a06f-78d444ced456" />
 
+
+
+## Video demo
