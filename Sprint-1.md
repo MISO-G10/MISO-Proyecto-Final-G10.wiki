@@ -44,3 +44,4 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 
 
 ## Retrospectiva
+<img width="965" alt="image" src="https://github.com/user-attachments/assets/41943bae-9cb5-437b-a01b-71bad25c929f" />
