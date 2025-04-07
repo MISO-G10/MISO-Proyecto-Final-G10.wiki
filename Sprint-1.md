@@ -39,6 +39,14 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 <img width="813" alt="valor-negocio-sprint-1" src="https://github.com/user-attachments/assets/377f6b45-88f1-4bdc-a06f-78d444ced456" />
 
 
+## Ejecución de pruebas Release 1.0.0
+[Pruebas web,mobile,backend ejecutadas en el pipeline](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/pull/116/checks)
+
+## Code coverage
+Cobertura pruebas backend [en el siguiente link](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/actions/runs/14300519530/job/40074082374?pr=116)
+Ejemplo usuarios
+<img width="837" alt="image" src="https://github.com/user-attachments/assets/6f34c4d1-1e65-42fe-a95d-419f47acefd8" />
+
 
 ## Video demo
 [Voicethread video](https://uniandes.voicethread.com/myvoice/thread/30031505/169762150)
