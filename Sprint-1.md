@@ -41,3 +41,6 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 
 
 ## Video demo
+
+
+## Retrospectiva
