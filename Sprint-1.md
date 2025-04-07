@@ -23,7 +23,9 @@ Cada historia tendrá una rama feature asociada, una vez terminado la persona re
 
 
 # Velocity Chart
-Se calculará con base en los resultados en el cierre del sprint 1 (Semana 2)
+Se calcula con base en los resultados en el cierre del sprint 1 (Semana 2)
+<img width="1053" alt="image" src="https://github.com/user-attachments/assets/c5d308e3-9f48-45c8-a364-0df93e550cb8" />
+
 
 # Value Chart
 El siguiente cuadro se calculó con base en los valores asignados a cada historia en el campo "business value estimate" que determinan qué tan valiosa es una historia para el negocio en escala de 1 a 5. El diagrama muestra el avance semana a semana en cuanto a lo completado.
