@@ -17,6 +17,9 @@ Cada historia tendrá una rama feature asociada, una vez terminado la persona re
 <img width="1049" alt="image" src="https://github.com/user-attachments/assets/623f3dc3-bc89-43f8-8e16-07ab70e08e1b" />
 
 ## Semana 2
+<img width="1070" alt="image" src="https://github.com/user-attachments/assets/def51985-16e7-4cec-aa3b-c9e3383b7393" />
+
+<img width="1078" alt="image" src="https://github.com/user-attachments/assets/ae7342eb-7777-4d80-ba47-cd7e6642a287" />
 
 
 # Velocity Chart
