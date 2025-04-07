@@ -35,7 +35,7 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 ![WhatsApp Image 2025-03-30 at 5 19 18 PM](https://github.com/user-attachments/assets/0a1d7fcd-749d-44e7-875d-0a9e14ae0b4e)
 
 
-## Semana 2
+## Semana 2 - final de sprint 1
 <img width="813" alt="valor-negocio-sprint-1" src="https://github.com/user-attachments/assets/377f6b45-88f1-4bdc-a06f-78d444ced456" />
 
 
