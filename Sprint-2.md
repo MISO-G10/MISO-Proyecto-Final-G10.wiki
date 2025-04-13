@@ -13,18 +13,10 @@ Cada historia tendrá una rama feature asociada, una vez terminado la persona re
 # Burndown Chart
 
 ## Semana 1
-<img width="1083" alt="image" src="https://github.com/user-attachments/assets/2281dc2e-2cdb-43a8-9787-208080762b48" />
-<img width="1049" alt="image" src="https://github.com/user-attachments/assets/623f3dc3-bc89-43f8-8e16-07ab70e08e1b" />
-
-## Semana 2
-<img width="1070" alt="image" src="https://github.com/user-attachments/assets/def51985-16e7-4cec-aa3b-c9e3383b7393" />
-
-<img width="1078" alt="image" src="https://github.com/user-attachments/assets/ae7342eb-7777-4d80-ba47-cd7e6642a287" />
-
+xxxxxx
 
 # Velocity Chart
-Se calcula con base en los resultados en el cierre del sprint 1 (Semana 2)
-<img width="1053" alt="image" src="https://github.com/user-attachments/assets/c5d308e3-9f48-45c8-a364-0df93e550cb8" />
+Se calculará con base en los resultados en el cierre del sprint 2
 
 
 # Value Chart
