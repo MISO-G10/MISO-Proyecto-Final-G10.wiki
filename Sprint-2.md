@@ -24,7 +24,8 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 [Business Value Historias MVP](https://miso-uniandes-team-10.atlassian.net/issues/?filter=10001)
 
 ## Semana 3
-![WhatsApp Image 2025-03-30 at 5 19 18 PM](https://github.com/user-attachments/assets/0a1d7fcd-749d-44e7-875d-0a9e14ae0b4e)
+<img width="920" alt="Value chart semana 3" src="https://github.com/user-attachments/assets/0b2f402f-b392-4437-aef4-bae6f53f7ea5" />
+
 
 
 
