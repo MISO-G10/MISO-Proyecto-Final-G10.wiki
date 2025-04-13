@@ -36,4 +36,4 @@ xxxxxx
 xxxxxx
 
 ## Video demo
-[Voicethread video](https://uniandes.voicethread.com/myvoice/thread/30515546/171826956)
+[Voicethread video semana 3](https://uniandes.voicethread.com/myvoice/thread/30618092/172596392)
