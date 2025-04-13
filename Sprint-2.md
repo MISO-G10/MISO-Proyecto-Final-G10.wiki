@@ -29,17 +29,11 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 
 
 
-## Ejecución de pruebas Release 1.0.0
-[Pruebas web,mobile,backend ejecutadas en el pipeline](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/pull/116/checks)
+## Ejecución de pruebas semana 3
+xxxxxx
 
 ## Code coverage
-Cobertura pruebas backend [en el siguiente link](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/actions/runs/14300519530/job/40074082374?pr=116)
-Ejemplo usuarios
-<img width="837" alt="image" src="https://github.com/user-attachments/assets/6f34c4d1-1e65-42fe-a95d-419f47acefd8" />
-
+xxxxxx
 
 ## Video demo
 [Voicethread video](https://uniandes.voicethread.com/myvoice/thread/30515546/171826956)
-
-## Retrospectiva
-<img width="965" alt="image" src="https://github.com/user-attachments/assets/41943bae-9cb5-437b-a01b-71bad25c929f" />
