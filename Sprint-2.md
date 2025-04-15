@@ -35,7 +35,7 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 ## Ejecución de pruebas semana 3
 [Avance configuración de Locust (Pruebas de Desempeño)](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/tree/develop/Backend/frameworks-pruebas)
 
-[Pipelines de automatización de pruebas (Web, y backend):](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions)
+[Pipelines de automatización de pruebas (Web, y backend)](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions)
 
 ## Code coverage
 
