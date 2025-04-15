@@ -42,7 +42,7 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 Ejemplo code coverage actual para componente de Inventario 
 <img width="611" alt="code-coverage" src="https://github.com/user-attachments/assets/bf4611aa-ed7d-4cf0-8830-0a23a418b32e" />
 
-[Ir a pruebas y detalles de code coverage para todos los componentes:](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14427447001/job/40458152987) 
+[Ir a pruebas y detalles de code coverage para todos los componentes](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14427447001/job/40458152987) 
 
 
 ## Video demo
