@@ -21,8 +21,11 @@ Cada historia tendrá una rama feature asociada, una vez terminado la persona re
 ![image](https://github.com/user-attachments/assets/cf8f9f10-a719-4cc1-b742-7111b9374628)
 ![image](https://github.com/user-attachments/assets/87b6af70-b88c-4596-ab30-6e5b282c7406)
 
+## Semana 4
+
+
 # Velocity Chart
-Se calculará con base en los resultados en el cierre del sprint 2
+Se calcula con base en los resultados en el cierre del sprint 2
 
 
 # Value Chart
