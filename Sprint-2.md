@@ -56,7 +56,7 @@ Ejemplo code coverage actual para componente de Inventario
 [Voicethread video semana 3](https://uniandes.voicethread.com/myvoice/thread/30618092/172596392)
 
 ## Video demo - cierre sprint 2
-[Voicethread video cierre sprint 2](https://uniandes.voicethread.com/myvoice/thread/30618092/172596392)
+[Voicethread video cierre sprint 2](https://uniandes.voicethread.com/myvoice/thread/30689427)
 
 ## Retrospectiva Sprint 2
 ![image](https://github.com/user-attachments/assets/f6d99934-0561-40ba-84f7-5d1b4e672160)
