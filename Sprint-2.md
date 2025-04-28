@@ -47,6 +47,7 @@ Ejemplo code coverage actual para componente de Inventario
 
 ## Pipelines de automatización
 [Pipelines de automatización de pruebas (Web, backend y mobile)](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions)
+
 [Avance configuración de Locust (Pruebas de Desempeño)](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/tree/develop/Backend/frameworks-pruebas)
 
 ## Ejecución de pruebas semana 4 - cierre sprint 2
