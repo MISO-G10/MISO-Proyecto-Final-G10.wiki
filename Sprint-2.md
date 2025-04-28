@@ -17,7 +17,6 @@ Cada historia tendrá una rama feature asociada, una vez terminado la persona re
 ![image](https://github.com/user-attachments/assets/cf8f9f10-a719-4cc1-b742-7111b9374628)
 ![image](https://github.com/user-attachments/assets/87b6af70-b88c-4596-ab30-6e5b282c7406)
 
-
 # Velocity Chart
 Se calculará con base en los resultados en el cierre del sprint 2
 
@@ -29,7 +28,8 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 ## Semana 3
 <img width="920" alt="Value chart semana 3" src="https://github.com/user-attachments/assets/0b2f402f-b392-4437-aef4-bae6f53f7ea5" />
 
-
+## Semana 4 - Cierre sprint 2
+![Gráfico de valor Sprint 2](https://github.com/user-attachments/assets/759b76f1-f8b7-42f3-a0f9-f02646fb4c4c)
 
 
 ## Ejecución de pruebas semana 3
