@@ -50,7 +50,7 @@ Ejemplo code coverage actual para componente de Inventario
 <img width="789" alt="inventarios" src="https://github.com/user-attachments/assets/9c22c2cc-1716-4aca-9b43-ef582f3fb469" />
 <img width="782" alt="visitas" src="https://github.com/user-attachments/assets/01f0183f-f64f-4afb-b439-cbaa3d0cacc1" />
 
-
+[Ir a pruebas y detalles de code coverage para todos los componentes](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14427447001/job/40458152987)
 
 ## Video demo - Semana 3
 [Voicethread video semana 3](https://uniandes.voicethread.com/myvoice/thread/30618092/172596392)
