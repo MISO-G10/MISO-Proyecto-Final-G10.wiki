@@ -44,8 +44,18 @@ Ejemplo code coverage actual para componente de Inventario
 
 [Ir a pruebas y detalles de code coverage para todos los componentes](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14427447001/job/40458152987) 
 
+## Ejecución de pruebas semana 4 - cierre sprint 2
+<img width="635" alt="usuarios" src="https://github.com/user-attachments/assets/9f514c8c-5616-46ad-981b-d235eadcf40b" />
+<img width="637" alt="fabricantes" src="https://github.com/user-attachments/assets/c38aeb4f-5081-4212-913d-771b99e6eac3" />
+<img width="789" alt="inventarios" src="https://github.com/user-attachments/assets/9c22c2cc-1716-4aca-9b43-ef582f3fb469" />
+<img width="782" alt="visitas" src="https://github.com/user-attachments/assets/01f0183f-f64f-4afb-b439-cbaa3d0cacc1" />
 
-## Video demo
+
+
+## Video demo - Semana 3
+[Voicethread video semana 3](https://uniandes.voicethread.com/myvoice/thread/30618092/172596392)
+
+## Video demo - cierre sprint 2
 [Voicethread video semana 3](https://uniandes.voicethread.com/myvoice/thread/30618092/172596392)
 
 ## Retrospectiva
