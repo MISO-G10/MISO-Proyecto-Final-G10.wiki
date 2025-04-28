@@ -22,10 +22,14 @@ Cada historia tendrá una rama feature asociada, una vez terminado la persona re
 ![image](https://github.com/user-attachments/assets/87b6af70-b88c-4596-ab30-6e5b282c7406)
 
 ## Semana 4
+<img width="1066" alt="image" src="https://github.com/user-attachments/assets/b0f7e30c-4334-45a3-800b-bebd1467e7eb" />
+<img width="1092" alt="image" src="https://github.com/user-attachments/assets/317fba51-3081-4611-a854-642bb53796b9" />
+<img width="1090" alt="image" src="https://github.com/user-attachments/assets/a387be1c-4fe3-419d-83cb-68e5258a5185" />
 
 
 # Velocity Chart
 Se calcula con base en los resultados en el cierre del sprint 2
+<img width="1070" alt="image" src="https://github.com/user-attachments/assets/4ce30235-8f8d-4f92-b497-df5412c005b1" />
 
 
 # Value Chart
