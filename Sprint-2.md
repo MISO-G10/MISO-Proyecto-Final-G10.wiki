@@ -77,3 +77,6 @@ Ejemplo code coverage actual para componente de Inventario
 
 ## Retrospectiva Sprint 2
 ![image](https://github.com/user-attachments/assets/f6d99934-0561-40ba-84f7-5d1b4e672160)
+
+## Planeación Sprint 3 - HU detalladas
+https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?epics=visible&selectedIssue=SCRUM-73
