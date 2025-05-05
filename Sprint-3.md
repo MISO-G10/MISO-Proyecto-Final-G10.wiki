@@ -43,4 +43,4 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 [Pipelines asociados a automatización de pruebas](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14827273123)
 
 ## Video demo
-link al video
+[Ir al video de avance Sprint 3 - semana 1](https://uniandes.voicethread.com/myvoice/thread/30722291/173455525)
