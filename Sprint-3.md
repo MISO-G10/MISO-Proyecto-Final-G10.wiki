@@ -29,7 +29,7 @@ imagen
 
 
 ## Ejecución de pruebas avance semana 1
-[Pruebas web,mobile,backend ejecutadas en el pipeline](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/pull/116/checks)
+[Pruebas ejecutadas en el pipeline CICD](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14827145336/job/41621909871)
 
 ## Code coverage
 Cobertura pruebas backend [en el siguiente link](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/actions/runs/14300519530/job/40074082374?pr=116)
