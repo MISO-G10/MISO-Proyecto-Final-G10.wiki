@@ -29,7 +29,8 @@ Se calculará con base en los resultados en el cierre del sprint 3
 El siguiente cuadro se calculó con base en los valores asignados a cada historia en el campo "business value estimate" que determinan qué tan valiosa es una historia para el negocio en escala de 1 a 5. El diagrama muestra el avance semana a semana en cuanto a lo completado.
 
 ## Semana 1
-imagen
+![value-diagram-s5](https://github.com/user-attachments/assets/03be3229-acdb-4d39-aab6-c05d03edbf5c)
+
 
 
 
