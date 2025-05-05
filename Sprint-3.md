@@ -36,7 +36,7 @@ imagen
 
 
 ## Pipelines de CICD
-Cobertura pruebas backend [en el siguiente link](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14827273123)
+[Pipelines asociados a automatización de pruebas](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14827273123)
 
 ## Video demo
 link al video
