@@ -35,7 +35,7 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 ## Ejecución de pruebas avance semana 1
 [Pruebas ejecutadas en el pipeline CICD](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14827273123/job/41622209381)
 
-#### Ejemplo de code coverage del componente de visitas (todos se pueden ver en el link anterior):
+#### Ejemplo de code coverage del microservicio de visitas (todos los miocroservicios se pueden ver en el link anterior)
 <img width="838" alt="Screenshot 2025-05-04 at 8 15 16 PM" src="https://github.com/user-attachments/assets/b73ac825-d042-4e31-9b94-11eaac95e24b" />
 
 
