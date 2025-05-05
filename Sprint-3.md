@@ -16,7 +16,9 @@ https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/
 # Burndown Chart
 
 ## Semana 1
-imagen
+<img width="1160" alt="image" src="https://github.com/user-attachments/assets/cc596962-432f-4955-931e-5b40d1076362" />
+<img width="1178" alt="image" src="https://github.com/user-attachments/assets/32401524-ebab-4922-a078-f72519a38328" />
+
 
 
 # Velocity Chart
