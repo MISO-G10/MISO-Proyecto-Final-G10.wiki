@@ -39,7 +39,7 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 <img width="838" alt="Screenshot 2025-05-04 at 8 15 16 PM" src="https://github.com/user-attachments/assets/b73ac825-d042-4e31-9b94-11eaac95e24b" />
 
 
-## Pipelines de CICD
+## Pipelines de CI/CD
 [Pipelines asociados a automatización de pruebas](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14827273123)
 
 ## Video demo
