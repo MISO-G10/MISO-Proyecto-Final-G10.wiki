@@ -31,6 +31,10 @@ imagen
 ## Ejecución de pruebas avance semana 1
 [Pruebas ejecutadas en el pipeline CICD](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14827145336/job/41621909871)
 
+#### Ejemplo de code coverage del componente de visitas (todos se pueden ver en el link anterior):
+<img width="838" alt="Screenshot 2025-05-04 at 8 15 16 PM" src="https://github.com/user-attachments/assets/b73ac825-d042-4e31-9b94-11eaac95e24b" />
+
+
 ## Code coverage
 Cobertura pruebas backend [en el siguiente link](https://github.com/pbohorqueza/MISO-Proyecto-Final-G10/actions/runs/14300519530/job/40074082374?pr=116)
 
