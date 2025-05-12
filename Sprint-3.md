@@ -34,6 +34,8 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 ## Semana 1
 ![value-diagram-s5](https://github.com/user-attachments/assets/6504271b-072e-417b-b4c0-538a04fc8229)
 
+## Semana 2
+
 
 ## Ejecución de pruebas avance semana 1
 [Pruebas ejecutadas en el pipeline CICD](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14827273123/job/41622209381)
