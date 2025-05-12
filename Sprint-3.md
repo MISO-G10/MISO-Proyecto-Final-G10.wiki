@@ -35,6 +35,7 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 ![value-diagram-s5](https://github.com/user-attachments/assets/6504271b-072e-417b-b4c0-538a04fc8229)
 
 ## Semana 2
+![value-diagram-sprint3-s2](https://github.com/user-attachments/assets/6fadf9f8-50d5-4fb5-b15d-6d654a82ba0a)
 
 
 ## Ejecución de pruebas avance semana 1
