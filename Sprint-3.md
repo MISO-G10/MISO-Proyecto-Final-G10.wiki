@@ -19,6 +19,9 @@ https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/
 <img width="1160" alt="image" src="https://github.com/user-attachments/assets/cc596962-432f-4955-931e-5b40d1076362" />
 <img width="1178" alt="image" src="https://github.com/user-attachments/assets/32401524-ebab-4922-a078-f72519a38328" />
 
+## Semana 2
+<img width="1178" alt="image" src="https://github.com/user-attachments/assets/928edb0e-ec27-48c1-9a77-8dbf98446e1f" />
+<img width="1203" alt="image" src="https://github.com/user-attachments/assets/5c1a189a-5c8f-4ce2-8246-343d30e88f21" />
 
 
 # Velocity Chart
@@ -35,6 +38,9 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 ## Ejecución de pruebas avance semana 1
 [Pruebas ejecutadas en el pipeline CICD](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14827273123/job/41622209381)
 
+## Ejecución de pruebas avance semana 2
+[Pruebas ejecutadas en el pipeline CICD](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14957089236)
+
 #### Ejemplo de code coverage del microservicio de visitas (todos los miocroservicios se pueden ver en el link anterior)
 <img width="838" alt="Screenshot 2025-05-04 at 8 15 16 PM" src="https://github.com/user-attachments/assets/b73ac825-d042-4e31-9b94-11eaac95e24b" />
 
@@ -44,3 +50,5 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 
 ## Video demo
 [Ir al video de avance Sprint 3 - semana 1](https://uniandes.voicethread.com/myvoice/thread/30722291/173455525)
+
+[Ir al video de avance Sprint 3 - semana 2](https://uniandes.voicethread.com/myvoice/thread/30722291/173455525)
