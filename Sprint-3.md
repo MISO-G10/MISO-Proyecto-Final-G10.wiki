@@ -70,6 +70,6 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 
 ## Retrospectiva
 
-<img width="703" alt="image" src="https://github.com/user-attachments/assets/53a9a3c6-2c9d-4d71-8d34-3e7cd1f92775" />
+<img width="772" alt="image" src="https://github.com/user-attachments/assets/7088b178-379a-4596-b870-0633560aa51a" />
 
 
