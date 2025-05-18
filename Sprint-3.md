@@ -23,9 +23,15 @@ https://miso-uniandes-team-10.atlassian.net/jira/software/projects/SCRUM/boards/
 <img width="1178" alt="image" src="https://github.com/user-attachments/assets/928edb0e-ec27-48c1-9a77-8dbf98446e1f" />
 <img width="1203" alt="image" src="https://github.com/user-attachments/assets/5c1a189a-5c8f-4ce2-8246-343d30e88f21" />
 
+## Semana 3
+<img width="1158" alt="image" src="https://github.com/user-attachments/assets/d8c298b9-2434-40b6-b272-b36687ac765e" />
+<img width="1205" alt="image" src="https://github.com/user-attachments/assets/b229d9ce-6dd0-4b06-b0cd-e1c7077bf7a7" />
+
 
 # Velocity Chart
-Se calculará con base en los resultados en el cierre del sprint 3
+Con base en los resultados de cierre del sprint:
+<img width="1155" alt="image" src="https://github.com/user-attachments/assets/9d3857bf-545a-46ef-acef-d9b0862006d0" />
+<img width="1171" alt="image" src="https://github.com/user-attachments/assets/6b824fec-6748-45a0-92c3-6772f78db7cb" />
 
 
 # Value Chart
@@ -43,6 +49,11 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 
 ## Ejecución de pruebas avance semana 2
 [Pruebas ejecutadas en el pipeline CICD](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14957089236)
+
+## Ejecución de pruebas avance semana 3
+[Pruebas ejecutadas en el pipeline CICD](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/15099141485/job/42437790562?pr=226)
+
+
 
 #### Ejemplo de code coverage del microservicio de visitas (todos los miocroservicios se pueden ver en el link anterior)
 <img width="838" alt="Screenshot 2025-05-04 at 8 15 16 PM" src="https://github.com/user-attachments/assets/b73ac825-d042-4e31-9b94-11eaac95e24b" />
