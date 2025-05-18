@@ -78,4 +78,6 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 
 <img width="772" alt="image" src="https://github.com/user-attachments/assets/7088b178-379a-4596-b870-0633560aa51a" />
 
+## Manual de usuario
 
+[Ir al Manual de usuario](https://docs.google.com/document/d/1Fkwd5HD3X-kh9GR6aI0Ge0KiIJSqztKw)
