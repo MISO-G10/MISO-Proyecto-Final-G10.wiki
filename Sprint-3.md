@@ -43,6 +43,10 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 ## Semana 2
 ![value-diagram-sprint3-s2](https://github.com/user-attachments/assets/6fadf9f8-50d5-4fb5-b15d-6d654a82ba0a)
 
+## Semana 3
+![value-diageam-sprint-3-s3](https://github.com/user-attachments/assets/77f6b46e-275d-42f8-a0a7-7c2060571d0d)
+
+
 
 ## Ejecución de pruebas avance semana 1
 [Pruebas ejecutadas en el pipeline CICD](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/actions/runs/14827273123/job/41622209381)
