@@ -71,6 +71,8 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 
 [Ir al video de avance Sprint 3 - semana 2](https://uniandes.voicethread.com/myvoice/thread/30755755)
 
+[Ir al video de avance Sprint 3 - semana 3](https://uniandes.voicethread.com/myvoice/thread/30870531)
+
 
 ## Retrospectiva
 
