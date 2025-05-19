@@ -92,4 +92,4 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 [Ir a la documentación](https://github.com/MISO-G10/MISO-Proyecto-Final-G10?tab=readme-ov-file#miso-proyecto-final---grupo-10)
 
 ## Release 3.0.0
-[Ir al release](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/tree/release-3.0.0)
+[Ir al release](https://github.com/MISO-G10/MISO-Proyecto-Final-G10/releases/tag/release_3.0.0)
