@@ -86,3 +86,7 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 ## Video de lecciones aprendidas
 
 [Ir al video de lecciones aprendidas](https://uniandes.voicethread.com/myvoice/thread/30870798)
+
+## Documentación técnica
+
+[Ir a la documentación](https://github.com/MISO-G10/MISO-Proyecto-Final-G10?tab=readme-ov-file#miso-proyecto-final---grupo-10)
