@@ -81,3 +81,8 @@ El siguiente cuadro se calculó con base en los valores asignados a cada histori
 ## Manual de usuario
 
 [Ir al Manual de usuario](https://docs.google.com/document/d/1Fkwd5HD3X-kh9GR6aI0Ge0KiIJSqztKw)
+
+
+## Video de lecciones aprendidas
+
+[Ir al video de lecciones aprendidas](https://uniandes.voicethread.com/myvoice/thread/30870798)
